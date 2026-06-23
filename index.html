@@ -62,8 +62,10 @@
         /* ── ONLINE COUNTER ── */
         .online-counter {
             position: fixed;
-            bottom: 18px;
-            right: 18px;
+            bottom: 24px;
+            right: 12px;
+            left: 12px;
+            justify-content: center;
             background: linear-gradient(135deg, var(--ouro), var(--ouro-claro));
             color: var(--azul);
             padding: 10px 18px;
@@ -222,7 +224,7 @@
         }
         .q-text {
             font-family: 'Playfair Display', serif;
-            font-size: clamp(1.25rem, 3.5vw, 1.8rem);
+            font-size: clamp(1.05rem, 3.5vw, 1.8rem);
             font-weight: 800;
             line-height: 1.4;
             margin-bottom: 10px;
@@ -273,7 +275,7 @@
             padding: 26px 28px;
             border-radius: 16px;
             animation: startPulse 2s infinite;
-            margin-bottom: 60px;
+            margin-bottom: 44px;
         }
         #start-btn .opt-label {
             color: var(--azul);
@@ -308,7 +310,7 @@
             display: grid;
             grid-template-columns: repeat(3,1fr);
             gap: 12px;
-            margin-top: 70px;
+            margin-top: 28px;
         }
         .start-card {
             background: rgba(201,162,39,0.12);
@@ -367,13 +369,13 @@
             background: rgba(201,162,39,0.1);
             border-left: 5px solid var(--ouro);
             border-radius: 0 14px 14px 0;
-            padding: 28px 24px;
-            margin-bottom: 28px;
+            padding: 20px 18px;
+            margin-bottom: 16px;
         }
         .divine-message p {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            font-size: clamp(1.05rem, 2.8vw, 1.25rem);
             color: var(--ouro-claro);
             line-height: 1.85;
             text-align: center;
@@ -384,12 +386,12 @@
             background: rgba(8,13,34,0.7);
             border: 1.5px solid rgba(201,162,39,0.25);
             border-radius: 14px;
-            padding: 28px 24px;
-            margin-bottom: 28px;
+            padding: 20px 18px;
+            margin-bottom: 16px;
         }
         .psalm-text-block h3 {
             font-family: 'Playfair Display', serif;
-            font-size: 1rem;
+            font-size: clamp(1rem, 2.5vw, 1.15rem);
             color: var(--ouro);
             text-transform: uppercase;
             letter-spacing: 2px;
@@ -399,10 +401,10 @@
             gap: 10px;
         }
         .psalm-text-block p {
-            font-size: clamp(0.92rem, 2.2vw, 1.05rem);
-            line-height: 1.9;
-            color: rgba(255,255,255,0.88);
-            font-style: italic;
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+            line-height: 1.8;
+            color: rgba(255,255,255,0.92);
+            font-style: normal;
         }
 
         /* MEDITATION, PRAYER, ACTION */
@@ -410,8 +412,8 @@
             background: rgba(8,13,34,0.6);
             border: 1.5px solid rgba(201,162,39,0.2);
             border-radius: 16px;
-            padding: 28px 24px;
-            margin-bottom: 20px;
+            padding: 22px 18px;
+            margin-bottom: 14px;
         }
         .ritual-block-header {
             display: flex;
@@ -1044,8 +1046,8 @@
         .text-center { text-align: center; }
 
         @media (max-width: 600px) {
-            .site-header { padding: 40px 16px 24px; }
-            .quiz-area { padding: 24px 16px; }
+            .site-header { padding: 40px 16px 20px; }
+            .quiz-area { padding: 20px 16px; }
             .result-wrap { padding: 20px 16px; }
             .product-section { padding: 26px 16px; }
             .bonus-card { padding: 18px 16px; }
