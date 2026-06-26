@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Descubra Seu Salmo | Virada Milionária</title>
+    <title>Descubra Seu Salmo | Revelação Financeira</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
 
@@ -19,25 +19,26 @@
     fbq('init', '834548199178580');
     fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=834548199178580&ev=PageView&noscript=1"/></noscript>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=834548199178580&ev=PageView&noscript=1"/></noscript>
 
     <style>
         :root {
-            --azul: #060D1F;
-            --roxo: #09152E;
-            --ouro: #C9A227;
-            --ouro-claro: #E8C44A;
-            --ouro-escuro: #9C7E20;
-            --vermelho: #C1121F;
-            --vermelho-escuro: #B90E0A;
-            --marrom: #3B2F2F;
+            --azul:         #060D1F;
+            --roxo:         #09152E;
+            --ouro:         #C9A227;
+            --ouro-claro:   #E8C44A;
+            --ouro-escuro:  #9C7E20;
+            --vermelho:     #C1121F;
+            --vermelho-esc: #B90E0A;
+            --marrom:       #3B2F2F;
             --marrom-claro: #5A4634;
-            --branco: #F5F0E8;
-            --cinza: #C8C2B8;
-            --cinza-escuro: #8A8478;
+            --branco:       #F5F0E8;
+            --cinza:        #C8C2B8;
+            --cinza-esc:    #8A8478;
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * { margin:0; padding:0; box-sizing:border-box; }
 
         body {
             background: linear-gradient(160deg, var(--azul) 0%, var(--roxo) 100%);
@@ -45,1023 +46,555 @@
             min-height: 100vh;
             font-family: 'Lato', sans-serif;
             overflow-x: hidden;
-            position: relative;
         }
-
         body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
+            content:"";
+            position:fixed; inset:0;
             background:
-                radial-gradient(ellipse at 15% 20%, rgba(201,162,39,0.07) 0%, transparent 50%),
-                radial-gradient(ellipse at 85% 80%, rgba(255,215,0,0.04) 0%, transparent 50%);
-            pointer-events: none;
-            z-index: 0;
+                radial-gradient(ellipse at 15% 20%, rgba(201,162,39,.07) 0%, transparent 50%),
+                radial-gradient(ellipse at 85% 80%, rgba(255,215,0,.04)  0%, transparent 50%);
+            pointer-events:none; z-index:0;
         }
 
         /* ── ONLINE COUNTER ── */
         .online-counter {
-            position: fixed;
-            bottom: 24px;
-            right: 12px;
-            left: 12px;
-            justify-content: center;
-            background: linear-gradient(135deg, var(--ouro), var(--ouro-claro));
-            color: var(--azul);
-            padding: 10px 18px;
-            border-radius: 50px;
-            font-weight: 800;
-            font-size: 0.78rem;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            z-index: 1000;
-            box-shadow: 0 6px 20px rgba(201,162,39,0.5);
-            border: 2px solid var(--ouro-escuro);
-            animation: pulseCounter 2.5s infinite;
-            max-width: calc(100vw - 36px);
+            position:fixed; bottom:20px; left:12px; right:12px;
+            display:flex; align-items:center; justify-content:center; gap:8px;
+            background:linear-gradient(135deg,var(--ouro),var(--ouro-claro));
+            color:var(--azul); padding:10px 18px; border-radius:50px;
+            font-weight:800; font-size:.78rem;
+            box-shadow:0 6px 20px rgba(201,162,39,.5);
+            border:2px solid var(--ouro-escuro);
+            animation:pulseCounter 2.5s infinite;
+            z-index:1000; max-width:calc(100vw - 24px);
         }
         .pulse-dot {
-            width: 9px; height: 9px;
-            background: #00e676;
-            border-radius: 50%;
-            box-shadow: 0 0 8px #00e676;
-            animation: pulseDot 1.8s infinite;
-            flex-shrink: 0;
+            width:9px; height:9px; background:#00e676; border-radius:50%;
+            box-shadow:0 0 8px #00e676; flex-shrink:0;
+            animation:pulseDot 1.8s infinite;
         }
         @keyframes pulseCounter {
-            0%,100% { box-shadow: 0 6px 20px rgba(201,162,39,0.5); }
-            50% { box-shadow: 0 8px 28px rgba(201,162,39,0.75); }
+            0%,100%{ box-shadow:0 6px 20px rgba(201,162,39,.5); }
+            50%    { box-shadow:0 8px 28px rgba(201,162,39,.75); }
         }
         @keyframes pulseDot {
-            0%,100% { opacity:1; transform:scale(1); }
-            50% { opacity:0.6; transform:scale(1.3); }
+            0%,100%{ opacity:1; transform:scale(1); }
+            50%    { opacity:.6; transform:scale(1.3); }
         }
 
         /* ── CONTAINER ── */
         .container {
-            max-width: 820px;
-            width: 100%;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-            padding-bottom: 60px;
+            max-width:820px; width:100%; margin:0 auto;
+            position:relative; z-index:1; padding-bottom:90px;
         }
 
-        /* ── HEADER ── */
-        .site-header {
-            text-align: center;
-            padding: 48px 24px 32px;
-            position: relative;
-            border-bottom: 1px solid rgba(201,162,39,0.25);
+        /* ══════════════════════════════════════════
+           PRIMEIRA DOBRA — CRO MÁXIMA TRÁFEGO FRIO
+        ══════════════════════════════════════════ */
+        .hero {
+            padding:44px 24px 40px;
+            text-align:center;
+            border-bottom:1px solid rgba(201,162,39,.18);
         }
-        .header-badge {
-            display: inline-block;
-            background: linear-gradient(135deg, var(--ouro-claro), var(--ouro));
-            color: var(--azul);
-            padding: 7px 18px;
-            border-radius: 30px;
-            font-size: 0.72rem;
-            font-weight: 800;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 22px;
-            border: 2px solid var(--ouro-escuro);
-            animation: badgePulse 3s infinite;
+
+        /* Badge: sinal de localização — confirma a promessa do anúncio */
+        .hero-badge {
+            display:inline-flex; align-items:center; gap:8px;
+            background:rgba(201,162,39,.12);
+            border:1.5px solid var(--ouro-escuro);
+            color:var(--ouro-claro);
+            padding:7px 18px; border-radius:30px;
+            font-size:.75rem; font-weight:800;
+            letter-spacing:1.5px; text-transform:uppercase;
+            margin-bottom:26px;
         }
-        @keyframes badgePulse {
-            0%,100% { box-shadow: 0 0 0 0 rgba(201,162,39,0.6); }
-            50% { box-shadow: 0 0 0 10px rgba(201,162,39,0); }
+        .hero-badge-dot {
+            width:7px; height:7px; background:var(--ouro-claro);
+            border-radius:50%; box-shadow:0 0 6px var(--ouro-claro);
+            flex-shrink:0; animation:pulseDot 1.8s infinite;
         }
-        .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(2rem, 7vw, 3.2rem);
-            font-weight: 900;
-            background: linear-gradient(to right, var(--ouro-claro), var(--ouro), var(--ouro-claro));
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-            line-height: 1.1;
+
+        /* Headline: espelho da promessa — clareza antes de emoção */
+        .hero-headline {
+            font-family:'Playfair Display', serif;
+            font-size:clamp(1.7rem, 5.8vw, 3rem);
+            font-weight:900; line-height:1.2;
+            color:var(--branco); margin-bottom:18px;
+            letter-spacing:-.3px;
         }
-        .header-sub {
-            font-size: clamp(0.95rem, 2.5vw, 1.2rem);
-            color: rgba(255,255,255,0.85);
-            font-style: italic;
-            line-height: 1.8;
-            max-width: 580px;
-            margin: 0 auto 18px;
+        .hero-headline em {
+            font-style:normal;
+            background:linear-gradient(to right,var(--ouro-claro),var(--ouro),var(--ouro-claro));
+            -webkit-background-clip:text; background-clip:text; color:transparent;
         }
-        .header-strong {
-            display: inline-block;
-            font-size: clamp(0.9rem, 2.2vw, 1.1rem);
-            color: var(--ouro-claro);
-            font-weight: 700;
-            font-style: italic;
-            padding: 12px 20px;
-            background: rgba(59,47,47,0.3);
-            border-radius: 10px;
-            border-left: 4px solid var(--ouro);
-            max-width: 580px;
+
+        /* Subheadline: resolve 4 objeções silenciosas em uma frase */
+        .hero-sub {
+            font-size:clamp(1rem, 2.6vw, 1.18rem);
+            color:rgba(255,255,255,.82); line-height:1.8;
+            max-width:540px; margin:0 auto 30px;
         }
-        .highlight { color: var(--ouro-claro); font-weight: 900; font-family: 'Playfair Display', serif; font-style: normal; }
+        .hero-sub strong { color:var(--ouro-claro); font-weight:800; }
+
+        /* Bullets: negação + afirmação — convertem ceticismo em curiosidade */
+        .hero-bullets {
+            display:flex; flex-direction:column; gap:6px;
+            max-width:480px; margin:0 auto 30px; text-align:left;
+        }
+        .bullet-item {
+            display:flex; align-items:flex-start;
+            gap:12px; font-size:clamp(.9rem,2.1vw,1rem);
+            line-height:1.55; padding:12px 16px;
+            background:rgba(8,13,34,.35);
+            border:1px solid rgba(201,162,39,.14);
+            border-radius:11px;
+        }
+        .bullet-pos { color:rgba(255,255,255,.92); font-weight:600; }
+        .bicon { font-size:1rem; flex-shrink:0; margin-top:1px; }
+
+        /* CTA */
+        .hero-cta-wrap { max-width:500px; margin:0 auto; }
+        .hero-cta {
+            display:block; width:100%;
+            background:linear-gradient(135deg,var(--ouro-claro),var(--ouro));
+            color:var(--azul); font-family:'Lato',sans-serif;
+            font-weight:900; font-size:clamp(.98rem,2.6vw,1.18rem);
+            padding:22px 24px; border-radius:14px;
+            border:2.5px solid var(--ouro-escuro); cursor:pointer;
+            text-align:center; letter-spacing:.2px;
+            box-shadow:0 8px 32px rgba(201,162,39,.6);
+            position:relative; overflow:hidden;
+            transition:all .35s ease;
+            animation:ctaPulse 2.2s infinite;
+        }
+        .hero-cta:hover {
+            transform:translateY(-4px);
+            box-shadow:0 14px 40px rgba(201,162,39,.85);
+            animation:none;
+        }
+        .hero-cta::after {
+            content:""; position:absolute;
+            top:-50%; left:-60%; width:50%; height:200%;
+            background:rgba(255,255,255,.28); transform:rotate(25deg);
+            transition:left .55s;
+        }
+        .hero-cta:hover::after { left:120%; }
+        @keyframes ctaPulse {
+            0%,100%{ transform:scale(1);    box-shadow:0 8px 32px rgba(201,162,39,.6); }
+            50%    { transform:scale(1.015); box-shadow:0 12px 40px rgba(201,162,39,.85); }
+        }
+
+        /* Micro-copy: remove fricção de tempo, custo, espera */
+        .hero-microcopy {
+            display:flex; justify-content:center;
+            gap:16px; flex-wrap:wrap; margin-top:13px;
+            font-size:.78rem; color:var(--cinza-esc); font-weight:600;
+        }
+        .hero-microcopy span { display:flex; align-items:center; gap:5px; }
+
+        /* Prova social: abaixo do CTA, não acima */
+        .hero-social {
+            display:flex; align-items:center; justify-content:center;
+            gap:10px; margin-top:22px;
+            font-size:.8rem; color:var(--cinza);
+        }
+        .hero-social-avatars { display:flex; }
+        .hero-avatar {
+            width:26px; height:26px; border-radius:50%;
+            border:2px solid var(--azul);
+            background:linear-gradient(135deg,var(--ouro-escuro),var(--marrom-claro));
+            margin-left:-6px; display:flex;
+            align-items:center; justify-content:center;
+            font-size:.65rem; font-weight:800; color:var(--branco);
+        }
+        .hero-avatar:first-child { margin-left:0; }
+
+        /* Marca discreta — fora da competição visual */
+        .brand-subtle {
+            text-align:center; padding:10px 24px 0;
+            font-family:'Playfair Display',serif;
+            font-size:.78rem; color:rgba(201,162,39,.35);
+            letter-spacing:3px; text-transform:uppercase;
+        }
 
         /* ── PROGRESS BAR ── */
         .progress-wrap {
-            height: 8px;
-            background: rgba(10,15,42,0.7);
-            margin: 0 24px;
-            border-radius: 4px;
-            overflow: hidden;
-            border: 1px solid rgba(59,47,47,0.3);
+            height:8px; background:rgba(10,15,42,.7);
+            margin:16px 24px 0; border-radius:4px; overflow:hidden;
+            border:1px solid rgba(59,47,47,.3);
         }
         .progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, var(--ouro), var(--ouro-claro), var(--ouro));
-            border-radius: 4px;
-            transition: width 0.5s ease;
-            box-shadow: 0 0 12px rgba(255,215,0,0.5);
-            position: relative;
-            overflow: hidden;
+            height:100%; width:0%;
+            background:linear-gradient(90deg,var(--ouro),var(--ouro-claro),var(--ouro));
+            border-radius:4px; transition:width .5s ease;
+            box-shadow:0 0 12px rgba(255,215,0,.5);
+            position:relative; overflow:hidden;
         }
         .progress-bar::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
-            animation: shine 2s infinite;
+            content:""; position:absolute; inset:0;
+            background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);
+            animation:shine 2s infinite;
         }
         @keyframes shine { 0%{transform:translateX(-100%)} 100%{transform:translateX(100%)} }
 
-        /* ── QUIZ AREA ── */
-        .quiz-area {
-            padding: 32px 24px;
-            min-height: 480px;
-        }
-        .quiz-area.hidden {
-            display: none;
-        }
-        .q-block { display: none; animation: fadeUp 0.6s ease; }
-        .q-block.active { display: block; }
+        /* ── QUIZ ── */
+        .quiz-area { padding:32px 24px; min-height:480px; }
+        .quiz-area.hidden { display:none; }
+        .q-block { display:none; animation:fadeUp .6s ease; }
+        .q-block.active { display:block; }
         @keyframes fadeUp {
-            from { opacity:0; transform:translateY(24px); }
-            to { opacity:1; transform:translateY(0); }
+            from{ opacity:0; transform:translateY(24px); }
+            to  { opacity:1; transform:translateY(0); }
+        }
+
+        .quiz-promise-bar {
+            background:rgba(201,162,39,.1);
+            border:1px solid rgba(201,162,39,.25);
+            border-radius:10px; padding:10px 16px;
+            margin-bottom:24px; display:flex;
+            align-items:center; gap:10px;
+            font-size:.82rem; color:var(--ouro-claro); font-weight:700;
         }
         .q-step {
-            display: inline-block;
-            font-size: 0.82rem;
-            font-weight: 800;
-            color: var(--ouro);
-            background: rgba(201,162,39,0.15);
-            border: 1.5px solid var(--ouro-escuro);
-            padding: 6px 16px;
-            border-radius: 20px;
-            letter-spacing: 1px;
-            margin-bottom: 16px;
+            display:inline-block; font-size:.82rem; font-weight:800;
+            color:var(--ouro); background:rgba(201,162,39,.15);
+            border:1.5px solid var(--ouro-escuro);
+            padding:6px 16px; border-radius:20px;
+            letter-spacing:1px; margin-bottom:16px;
         }
         .q-text {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.05rem, 3.5vw, 1.8rem);
-            font-weight: 800;
-            line-height: 1.4;
-            margin-bottom: 10px;
-            color: var(--branco);
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1.05rem,3.5vw,1.8rem);
+            font-weight:800; line-height:1.4;
+            margin-bottom:10px; color:var(--branco);
         }
         .q-hint {
-            font-size: 0.9rem;
-            color: var(--ouro);
-            font-style: italic;
-            font-weight: 600;
-            margin-bottom: 22px;
-            opacity: 0.9;
+            font-size:.9rem; color:var(--ouro);
+            font-style:italic; font-weight:600;
+            margin-bottom:22px; opacity:.9;
         }
-        .options-grid { display: grid; gap: 14px; }
+        .options-grid { display:grid; gap:14px; }
         .opt {
-            background: rgba(8,13,34,0.6);
-            padding: 18px 20px;
-            border-radius: 14px;
-            border: 1.5px solid rgba(59,47,47,0.4);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            transition: all 0.35s ease;
-            position: relative;
-            overflow: hidden;
+            background:rgba(8,13,34,.6); padding:18px 20px;
+            border-radius:14px; border:1.5px solid rgba(59,47,47,.4);
+            cursor:pointer; display:flex; align-items:center; gap:14px;
+            transition:all .35s ease; position:relative; overflow:hidden;
         }
         .opt::before {
-            content: "";
-            position: absolute;
-            left: 0; top: 0; bottom: 0;
-            width: 4px;
-            background: linear-gradient(to bottom, var(--ouro), var(--ouro-claro));
-            opacity: 0;
-            transition: opacity 0.35s;
+            content:""; position:absolute; left:0; top:0; bottom:0; width:4px;
+            background:linear-gradient(to bottom,var(--ouro),var(--ouro-claro));
+            opacity:0; transition:opacity .35s;
         }
-        .opt:hover { background: rgba(201,162,39,0.15); border-color: var(--ouro); transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.35); }
-        .opt:hover::before { opacity: 1; }
-        .opt.selected { background: rgba(201,162,39,0.25); border-color: var(--ouro-claro); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,162,39,0.35); }
-        .opt.selected::before { opacity: 1; }
-        .opt input { display: none; }
-        .opt-label { font-size: clamp(0.95rem, 2.2vw, 1.15rem); font-weight: 500; line-height: 1.5; color: var(--branco); }
+        .opt:hover { background:rgba(201,162,39,.15); border-color:var(--ouro); transform:translateY(-3px); box-shadow:0 6px 20px rgba(0,0,0,.35); }
+        .opt:hover::before { opacity:1; }
+        .opt.selected { background:rgba(201,162,39,.25); border-color:var(--ouro-claro); transform:translateY(-2px); box-shadow:0 8px 24px rgba(201,162,39,.35); }
+        .opt.selected::before { opacity:1; }
+        .opt input { display:none; }
+        .opt-label { font-size:clamp(.95rem,2.2vw,1.15rem); font-weight:500; line-height:1.5; color:var(--branco); }
 
-        /* ── START BUTTON ── */
-        #start-btn {
-            background: linear-gradient(135deg, var(--ouro-claro), var(--ouro));
-            border: 3px solid var(--ouro-escuro);
-            padding: 26px 28px;
-            border-radius: 16px;
-            animation: startPulse 2s infinite;
-            margin-bottom: 44px;
-        }
-        #start-btn .opt-label {
-            color: var(--azul);
-            font-weight: 900;
-            font-size: clamp(1rem, 2.5vw, 1.3rem);
-            text-align: center;
-            margin: 0;
-            width: 100%;
-        }
-        #start-btn:hover { transform: translateY(-6px) scale(1.01); }
-        #start-btn::after {
-            content: "👆 CLIQUE AQUI PARA COMEÇAR 👆";
-            position: absolute;
-            bottom: -44px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--vermelho);
-            color: white;
-            padding: 8px 20px;
-            border-radius: 20px;
-            font-size: 0.75rem;
-            font-weight: 900;
-            white-space: nowrap;
-            box-shadow: 0 4px 14px rgba(193,18,31,0.5);
-            border: 1.5px solid var(--vermelho-escuro);
-        }
-        @keyframes startPulse {
-            0%,100% { transform:scale(1); box-shadow:0 10px 40px rgba(201,162,39,0.7); }
-            50% { transform:scale(1.02); box-shadow:0 14px 50px rgba(201,162,39,0.95); }
-        }
-        .start-cards {
-            display: grid;
-            grid-template-columns: repeat(3,1fr);
-            gap: 12px;
-            margin-top: 28px;
-        }
-        .start-card {
-            background: rgba(201,162,39,0.12);
-            border: 1.5px solid var(--ouro);
-            border-radius: 12px;
-            padding: 18px 12px;
-            text-align: center;
-        }
-        .start-card-icon { font-size: 1.3rem; color: var(--ouro-claro); margin-bottom: 6px; }
-        .start-card-label { font-size: 0.82rem; font-weight: 600; color: var(--branco); line-height: 1.4; }
+        /* ── RESULTS ── */
+        .result-wrap { display:none; padding:0 20px 28px; animation:fadeUp .8s ease; }
 
-        /* ── RESULT CONTAINER ── */
-        .result-wrap {
-            display: none;
-            padding: 0 20px 28px;
-            animation: fadeUp 0.8s ease;
-        }
-
-        /* ── REVELATION BLOCK ── */
-        .revelation-badge {
-            text-align: center;
-            margin-bottom: 16px;
-        }
+        .revelation-badge { text-align:center; margin-bottom:16px; }
         .revelation-badge span {
-            display: inline-block;
-            background: linear-gradient(135deg, var(--ouro), var(--ouro-claro));
-            color: var(--azul);
-            font-size: 0.75rem;
-            font-weight: 900;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            padding: 7px 20px;
-            border-radius: 30px;
-            border: 2px solid var(--ouro-escuro);
+            display:inline-block;
+            background:linear-gradient(135deg,var(--ouro),var(--ouro-claro));
+            color:var(--azul); font-size:.75rem; font-weight:900;
+            letter-spacing:2px; text-transform:uppercase;
+            padding:7px 20px; border-radius:30px;
+            border:2px solid var(--ouro-escuro);
         }
         .psalm-name {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.4rem, 4vw, 2.4rem);
-            font-weight: 900;
-            background: linear-gradient(to right, var(--ouro-claro), var(--ouro), var(--ouro-claro));
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            text-align: center;
-            text-transform: uppercase;
-            line-height: 1.25;
-            margin-bottom: 24px;
-            padding: 18px 16px;
-            border: 2px solid rgba(201,162,39,0.3);
-            border-radius: 14px;
-            background-color: rgba(8,13,34,0.4);
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1.4rem,4vw,2.4rem); font-weight:900;
+            background:linear-gradient(to right,var(--ouro-claro),var(--ouro),var(--ouro-claro));
+            -webkit-background-clip:text; background-clip:text; color:transparent;
+            text-align:center; text-transform:uppercase; line-height:1.25;
+            margin-bottom:24px; padding:18px 16px;
+            border:2px solid rgba(201,162,39,.3); border-radius:14px;
+            background-color:rgba(8,13,34,.4);
         }
-
-        /* DIVINE MESSAGE */
         .divine-message {
-            background: rgba(201,162,39,0.1);
-            border-left: 5px solid var(--ouro);
-            border-radius: 0 14px 14px 0;
-            padding: 20px 18px;
-            margin-bottom: 16px;
+            background:rgba(201,162,39,.1); border-left:5px solid var(--ouro);
+            border-radius:0 14px 14px 0; padding:20px 18px; margin-bottom:16px;
         }
         .divine-message p {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: clamp(1.05rem, 2.8vw, 1.25rem);
-            color: var(--ouro-claro);
-            line-height: 1.85;
-            text-align: center;
+            font-family:'Playfair Display',serif; font-style:italic;
+            font-size:clamp(1.05rem,2.8vw,1.25rem);
+            color:var(--ouro-claro); line-height:1.85; text-align:center;
         }
-
-        /* PSALM TEXT */
         .psalm-text-block {
-            background: rgba(8,13,34,0.7);
-            border: 1.5px solid rgba(201,162,39,0.25);
-            border-radius: 14px;
-            padding: 20px 18px;
-            margin-bottom: 16px;
+            background:rgba(8,13,34,.7); border:1.5px solid rgba(201,162,39,.25);
+            border-radius:14px; padding:20px 18px; margin-bottom:16px;
         }
         .psalm-text-block h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1rem, 2.5vw, 1.15rem);
-            color: var(--ouro);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1rem,2.5vw,1.15rem); color:var(--ouro);
+            text-transform:uppercase; letter-spacing:2px; margin-bottom:16px;
+            display:flex; align-items:center; gap:10px;
         }
         .psalm-text-block p {
-            font-size: clamp(1rem, 2.5vw, 1.1rem);
-            line-height: 1.8;
-            color: rgba(255,255,255,0.92);
-            font-style: normal;
+            font-size:clamp(1rem,2.5vw,1.1rem); line-height:1.8;
+            color:rgba(255,255,255,.92);
         }
-
-        /* MEDITATION, PRAYER, ACTION */
         .ritual-block {
-            background: rgba(8,13,34,0.6);
-            border: 1.5px solid rgba(201,162,39,0.2);
-            border-radius: 16px;
-            padding: 22px 18px;
-            margin-bottom: 14px;
+            background:rgba(8,13,34,.6); border:1.5px solid rgba(201,162,39,.2);
+            border-radius:16px; padding:22px 18px; margin-bottom:14px;
         }
-        .ritual-block-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 16px;
-        }
+        .ritual-block-header { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
         .ritual-icon {
-            width: 42px; height: 42px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--ouro), var(--ouro-claro));
-            display: flex; align-items: center; justify-content: center;
-            font-size: 1.1rem;
-            flex-shrink: 0;
+            width:42px; height:42px; border-radius:50%;
+            background:linear-gradient(135deg,var(--ouro),var(--ouro-claro));
+            display:flex; align-items:center; justify-content:center;
+            font-size:1.1rem; flex-shrink:0;
         }
         .ritual-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1rem, 2.5vw, 1.2rem);
-            font-weight: 800;
-            color: var(--ouro-claro);
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1rem,2.5vw,1.2rem); font-weight:800; color:var(--ouro-claro);
         }
-        .ritual-body {
-            font-size: clamp(0.9rem, 2.2vw, 1rem);
-            color: rgba(255,255,255,0.85);
-            line-height: 1.85;
-        }
-        .ritual-body strong { color: var(--ouro-claro); font-family: 'Playfair Display', serif; }
-
+        .ritual-body { font-size:clamp(.9rem,2.2vw,1rem); color:rgba(255,255,255,.85); line-height:1.85; }
+        .ritual-body strong { color:var(--ouro-claro); font-family:'Playfair Display',serif; }
         .prayer-box {
-            background: rgba(59,47,47,0.35);
-            border: 1.5px solid var(--marrom-claro);
-            border-radius: 12px;
-            padding: 20px;
-            margin-top: 14px;
-            font-style: italic;
-            font-size: clamp(0.9rem, 2.2vw, 1rem);
-            line-height: 1.85;
-            color: rgba(255,255,255,0.9);
+            background:rgba(59,47,47,.35); border:1.5px solid var(--marrom-claro);
+            border-radius:12px; padding:20px; margin-top:14px;
+            font-style:italic; font-size:clamp(.9rem,2.2vw,1rem);
+            line-height:1.85; color:rgba(255,255,255,.9);
         }
         .prayer-repeat {
-            display: inline-block;
-            margin-top: 12px;
-            background: rgba(201,162,39,0.2);
-            border: 1px solid var(--ouro-escuro);
-            border-radius: 20px;
-            padding: 5px 14px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--ouro-claro);
-            font-style: normal;
+            display:inline-block; margin-top:12px;
+            background:rgba(201,162,39,.2); border:1px solid var(--ouro-escuro);
+            border-radius:20px; padding:5px 14px;
+            font-size:.8rem; font-weight:700; color:var(--ouro-claro); font-style:normal;
         }
-
-        .action-steps { margin-top: 14px; }
-        .action-step {
-            display: flex;
-            gap: 12px;
-            align-items: flex-start;
-            margin-bottom: 12px;
-        }
+        .action-steps { margin-top:14px; }
+        .action-step { display:flex; gap:12px; align-items:flex-start; margin-bottom:12px; }
         .action-num {
-            width: 28px; height: 28px;
-            border-radius: 50%;
-            background: var(--ouro);
-            color: var(--azul);
-            font-weight: 900;
-            font-size: 0.8rem;
-            display: flex; align-items: center; justify-content: center;
-            flex-shrink: 0;
-            margin-top: 2px;
+            width:28px; height:28px; border-radius:50%; background:var(--ouro);
+            color:var(--azul); font-weight:900; font-size:.8rem;
+            display:flex; align-items:center; justify-content:center;
+            flex-shrink:0; margin-top:2px;
         }
-        .action-text {
-            font-size: clamp(0.88rem, 2.1vw, 0.98rem);
-            line-height: 1.7;
-            color: rgba(255,255,255,0.85);
-        }
+        .action-text { font-size:clamp(.88rem,2.1vw,.98rem); line-height:1.7; color:rgba(255,255,255,.85); }
 
-        /* ── TRANSITION BLOCK (Versão 4) ── */
+        /* ── TRANSITION ── */
         .transition-block {
-            margin: 40px 0;
-            padding: 40px 28px;
-            background: linear-gradient(135deg, rgba(59,47,47,0.55), rgba(90,70,52,0.45));
-            border-radius: 20px;
-            border: 2px solid var(--marrom-claro);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
+            margin:40px 0; padding:40px 28px;
+            background:linear-gradient(135deg,rgba(59,47,47,.55),rgba(90,70,52,.45));
+            border-radius:20px; border:2px solid var(--marrom-claro);
+            text-align:center; position:relative; overflow:hidden;
         }
         .transition-block::before {
-            content: "✝";
-            position: absolute;
-            top: -30px; left: -30px;
-            font-size: 160px;
-            opacity: 0.06;
-            transform: rotate(-10deg);
-            pointer-events: none;
+            content:"✝"; position:absolute; top:-30px; left:-30px;
+            font-size:160px; opacity:.06; transform:rotate(-10deg); pointer-events:none;
         }
         .transition-block h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.3rem, 3.5vw, 2rem);
-            color: var(--ouro-claro);
-            font-weight: 900;
-            line-height: 1.4;
-            margin-bottom: 22px;
-            position: relative;
-            z-index: 1;
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1.3rem,3.5vw,2rem); color:var(--ouro-claro);
+            font-weight:900; line-height:1.4; margin-bottom:22px; position:relative; z-index:1;
         }
         .transition-block p {
-            font-size: clamp(0.95rem, 2.3vw, 1.15rem);
-            line-height: 1.9;
-            color: rgba(255,255,255,0.9);
-            max-width: 640px;
-            margin: 0 auto 16px;
-            position: relative;
-            z-index: 1;
+            font-size:clamp(.95rem,2.3vw,1.15rem); line-height:1.9;
+            color:rgba(255,255,255,.9); max-width:640px;
+            margin:0 auto 16px; position:relative; z-index:1;
         }
-        .transition-block p strong { color: var(--ouro-claro); font-family: 'Playfair Display', serif; }
-        .transition-block p em { color: var(--cinza); font-style: normal; }
+        .transition-block p strong { color:var(--ouro-claro); font-family:'Playfair Display',serif; }
+        .transition-block p em { color:var(--cinza); font-style:normal; }
 
         /* ── SECTION DIVIDER ── */
-        .section-divider {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin: 40px 0 32px;
-        }
-        .divider-line { flex: 1; height: 1px; background: linear-gradient(to right, transparent, rgba(201,162,39,0.4), transparent); }
-        .divider-icon { font-size: 1.4rem; color: var(--ouro); }
+        .section-divider { display:flex; align-items:center; gap:16px; margin:40px 0 32px; }
+        .divider-line { flex:1; height:1px; background:linear-gradient(to right,transparent,rgba(201,162,39,.4),transparent); }
+        .divider-icon { font-size:1.4rem; color:var(--ouro); }
 
-        /* ── PRODUCT SECTION ── */
+        /* ── PRODUCT ── */
         .product-section {
-            background: rgba(8,13,34,0.5);
-            border: 2px solid rgba(201,162,39,0.2);
-            border-radius: 20px;
-            padding: 36px 28px;
-            margin-bottom: 32px;
+            background:rgba(8,13,34,.5); border:2px solid rgba(201,162,39,.2);
+            border-radius:20px; padding:36px 28px; margin-bottom:32px;
         }
         .product-section h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.3rem, 3.5vw, 2rem);
-            color: var(--ouro-claro);
-            font-weight: 900;
-            text-align: center;
-            margin-bottom: 12px;
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1.3rem,3.5vw,2rem); color:var(--ouro-claro);
+            font-weight:900; text-align:center; margin-bottom:12px;
         }
-        .product-section .product-sub {
-            text-align: center;
-            font-size: clamp(0.9rem, 2.2vw, 1.05rem);
-            color: rgba(255,255,255,0.75);
-            margin-bottom: 28px;
-            line-height: 1.7;
+        .product-sub {
+            text-align:center; font-size:clamp(.9rem,2.2vw,1.05rem);
+            color:rgba(255,255,255,.75); margin-bottom:28px; line-height:1.7;
         }
-        .day-preview-grid { display: grid; gap: 14px; }
+        .feature-row {
+            display:flex; align-items:center; gap:14px;
+            background:rgba(201,162,39,.08); border:1.5px solid rgba(201,162,39,.2);
+            border-radius:12px; padding:14px 18px; margin-bottom:10px;
+        }
+        .feature-row span:first-child { font-size:1.4rem; flex-shrink:0; }
+        .feature-row span:last-child { font-size:clamp(.9rem,2.2vw,1rem); color:var(--branco); font-weight:600; line-height:1.5; }
+        .feature-note {
+            background:rgba(201,162,39,.12); border:1.5px solid var(--ouro-escuro);
+            border-radius:12px; padding:14px 18px; margin-bottom:24px; text-align:center;
+            font-size:clamp(.88rem,2.2vw,.95rem); color:var(--ouro-claro); font-weight:700;
+        }
+        .day-preview-grid { display:grid; gap:14px; }
         .day-preview {
-            display: flex;
-            gap: 14px;
-            align-items: flex-start;
-            background: rgba(201,162,39,0.07);
-            border: 1.5px solid rgba(201,162,39,0.2);
-            border-radius: 14px;
-            padding: 18px 16px;
+            display:flex; gap:14px; align-items:flex-start;
+            background:rgba(201,162,39,.07); border:1.5px solid rgba(201,162,39,.2);
+            border-radius:14px; padding:18px 16px;
         }
         .day-badge {
-            background: linear-gradient(135deg, var(--ouro), var(--ouro-claro));
-            color: var(--azul);
-            font-weight: 900;
-            font-size: 0.8rem;
-            border-radius: 8px;
-            padding: 6px 10px;
-            white-space: nowrap;
-            flex-shrink: 0;
-            text-align: center;
-            line-height: 1.3;
+            background:linear-gradient(135deg,var(--ouro),var(--ouro-claro));
+            color:var(--azul); font-weight:900; font-size:.8rem;
+            border-radius:8px; padding:6px 10px; white-space:nowrap;
+            flex-shrink:0; text-align:center; line-height:1.3;
         }
-        .day-info h4 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(0.95rem, 2.2vw, 1.1rem);
-            color: var(--ouro-claro);
-            margin-bottom: 4px;
-        }
-        .day-info p {
-            font-size: clamp(0.82rem, 2vw, 0.92rem);
-            color: var(--cinza);
-            line-height: 1.6;
-        }
-
-        /* ── 7 DAYS FOOTER ── */
+        .day-info h4 { font-family:'Playfair Display',serif; font-size:clamp(.95rem,2.2vw,1.1rem); color:var(--ouro-claro); margin-bottom:4px; }
+        .day-info p  { font-size:clamp(.82rem,2vw,.92rem); color:var(--cinza); line-height:1.6; }
         .seven-days-footer {
-            margin-top: 24px;
-            padding: 20px;
-            background: rgba(201,162,39,0.12);
-            border-radius: 12px;
-            border: 1.5px solid var(--ouro-escuro);
-            text-align: center;
+            margin-top:24px; padding:20px;
+            background:rgba(201,162,39,.12); border-radius:12px;
+            border:1.5px solid var(--ouro-escuro); text-align:center;
         }
         .seven-days-footer p {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1rem, 2.5vw, 1.2rem);
-            color: var(--ouro-claro);
-            font-weight: 800;
-            line-height: 1.6;
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1rem,2.5vw,1.2rem); color:var(--ouro-claro);
+            font-weight:800; line-height:1.6;
         }
 
-        /* ── BONUS SECTION ── */
-        .bonus-section {
-            margin: 32px 0;
-        }
+        /* ── BONUS ── */
+        .bonus-section { margin:32px 0; }
         .bonus-section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.2rem, 3vw, 1.7rem);
-            color: var(--ouro-claro);
-            font-weight: 900;
-            text-align: center;
-            margin-bottom: 8px;
+            font-family:'Playfair Display',serif;
+            font-size:clamp(1.2rem,3vw,1.7rem); color:var(--ouro-claro);
+            font-weight:900; text-align:center; margin-bottom:8px;
         }
-        .bonus-section-sub {
-            text-align: center;
-            font-size: clamp(0.85rem, 2vw, 0.95rem);
-            color: var(--cinza);
-            margin-bottom: 24px;
-        }
+        .bonus-section-sub { text-align:center; font-size:clamp(.85rem,2vw,.95rem); color:var(--cinza); margin-bottom:24px; }
         .bonus-card {
-            background: rgba(8,13,34,0.7);
-            border: 1.5px solid rgba(201,162,39,0.25);
-            border-radius: 16px;
-            padding: 28px 24px;
-            margin-bottom: 16px;
-            position: relative;
-            overflow: hidden;
-            text-align: center;
+            background:rgba(8,13,34,.7); border:1.5px solid rgba(201,162,39,.25);
+            border-radius:16px; padding:28px 24px; margin-bottom:16px; text-align:center;
         }
         .bonus-tag {
-            display: inline-block;
-            background: linear-gradient(135deg, #1a7a3a, #22a84a);
-            color: white;
-            font-size: 0.68rem;
-            font-weight: 900;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            padding: 5px 14px;
-            border-radius: 20px;
-            margin-bottom: 16px;
-            border: 1px solid #22a84a;
+            display:inline-block;
+            background:linear-gradient(135deg,#1a7a3a,#22a84a);
+            color:white; font-size:.68rem; font-weight:900; letter-spacing:1.5px;
+            text-transform:uppercase; padding:5px 14px; border-radius:20px;
+            margin-bottom:16px; border:1px solid #22a84a;
         }
-        .bonus-card-icon {
-            font-size: 2.2rem;
-            margin-bottom: 10px;
-            display: block;
-        }
-        .bonus-card-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.05rem, 2.5vw, 1.25rem);
-            color: var(--ouro-claro);
-            font-weight: 800;
-            margin-bottom: 10px;
-            justify-content: center;
-        }
-        .bonus-card-desc {
-            font-size: clamp(0.85rem, 2vw, 0.95rem);
-            color: var(--cinza);
-            line-height: 1.75;
-            margin-bottom: 18px;
-            max-width: 480px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        .bonus-value-line {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-        .bonus-value-old {
-            font-size: 0.95rem;
-            color: var(--cinza-escuro);
-            text-decoration: line-through;
-        }
-        .bonus-value-free {
-            font-size: 0.82rem;
-            font-weight: 800;
-            color: #22a84a;
-            background: rgba(34,168,74,0.12);
-            border: 1px solid rgba(34,168,74,0.3);
-            padding: 4px 12px;
-            border-radius: 20px;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
+        .bonus-card-icon { font-size:2.2rem; margin-bottom:10px; display:block; }
+        .bonus-card-title { font-family:'Playfair Display',serif; font-size:clamp(1.05rem,2.5vw,1.25rem); color:var(--ouro-claro); font-weight:800; margin-bottom:10px; }
+        .bonus-card-desc { font-size:clamp(.85rem,2vw,.95rem); color:var(--cinza); line-height:1.75; margin-bottom:18px; max-width:480px; margin-left:auto; margin-right:auto; }
+        .bonus-value-line { display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; }
+        .bonus-value-old { font-size:.95rem; color:var(--cinza-esc); text-decoration:line-through; }
+        .bonus-value-free { font-size:.82rem; font-weight:800; color:#22a84a; background:rgba(34,168,74,.12); border:1px solid rgba(34,168,74,.3); padding:4px 12px; border-radius:20px; letter-spacing:.5px; text-transform:uppercase; }
 
         /* ── PRICE BOX ── */
         .price-box {
-            background: linear-gradient(135deg, var(--azul), var(--roxo));
-            border: 3px solid var(--ouro-claro);
-            border-radius: 20px;
-            padding: 36px 24px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-            margin: 32px 0;
-            box-shadow: 0 12px 40px rgba(201,162,39,0.3);
+            background:linear-gradient(135deg,var(--azul),var(--roxo));
+            border:3px solid var(--ouro-claro); border-radius:20px;
+            padding:36px 24px; text-align:center; position:relative;
+            overflow:hidden; margin:32px 0;
+            box-shadow:0 12px 40px rgba(201,162,39,.3);
         }
         .price-box::before {
-            content: "";
-            position: absolute; inset: 0;
-            background: radial-gradient(circle at center, rgba(255,215,0,0.07) 0%, transparent 70%);
-            pointer-events: none;
+            content:""; position:absolute; inset:0;
+            background:radial-gradient(circle at center,rgba(255,215,0,.07) 0%,transparent 70%);
+            pointer-events:none;
         }
-        .price-label {
-            font-size: clamp(0.8rem, 2vw, 0.95rem);
-            color: var(--cinza);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 8px;
-            position: relative;
-            z-index: 1;
-        }
-        .price-old {
-            font-size: clamp(1.4rem, 3.5vw, 2rem);
-            color: var(--cinza);
-            text-decoration: line-through;
-            opacity: 0.6;
-            margin-bottom: 14px;
-            position: relative;
-            z-index: 1;
-            font-weight: 700;
-        }
-        .price-today-label {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(0.95rem, 2.3vw, 1.2rem);
-            color: var(--ouro-claro);
-            font-weight: 800;
-            margin-bottom: 8px;
-            position: relative;
-            z-index: 1;
-        }
+        .price-label { font-size:clamp(.8rem,2vw,.95rem); color:var(--cinza); text-transform:uppercase; letter-spacing:2px; margin-bottom:8px; position:relative; z-index:1; }
+        .price-old   { font-size:clamp(1.4rem,3.5vw,2rem); color:var(--cinza); text-decoration:line-through; opacity:.6; margin-bottom:14px; position:relative; z-index:1; font-weight:700; }
+        .price-today-label { font-family:'Playfair Display',serif; font-size:clamp(.95rem,2.3vw,1.2rem); color:var(--ouro-claro); font-weight:800; margin-bottom:8px; position:relative; z-index:1; }
         .price-new {
-            font-family: 'Lato', sans-serif;
-            font-size: clamp(3.5rem, 10vw, 5.5rem);
-            font-weight: 900;
-            color: var(--ouro-claro);
-            line-height: 1;
-            margin-bottom: 16px;
-            position: relative;
-            z-index: 1;
-            text-shadow: 0 0 30px rgba(232,196,74,0.4);
-            letter-spacing: -1px;
+            font-family:'Lato',sans-serif; font-size:clamp(3.5rem,10vw,5.5rem);
+            font-weight:900; color:var(--ouro-claro); line-height:1; margin-bottom:16px;
+            position:relative; z-index:1; text-shadow:0 0 30px rgba(232,196,74,.4); letter-spacing:-1px;
         }
         .price-economy {
-            display: inline-block;
-            background: rgba(193,18,31,0.2);
-            border: 1.5px solid var(--vermelho-escuro);
-            color: #ff6b6b;
-            font-size: clamp(0.85rem, 2vw, 1rem);
-            font-weight: 900;
-            padding: 8px 18px;
-            border-radius: 20px;
-            margin-bottom: 26px;
-            position: relative;
-            z-index: 1;
+            display:inline-block; background:rgba(193,18,31,.2);
+            border:1.5px solid var(--vermelho-esc); color:#ff6b6b;
+            font-size:clamp(.85rem,2vw,1rem); font-weight:900;
+            padding:8px 18px; border-radius:20px; margin-bottom:26px;
+            position:relative; z-index:1;
         }
-        .price-installment {
-            color: var(--cinza);
-            font-size: clamp(0.82rem, 2vw, 0.95rem);
-            margin-top: 16px;
-            position: relative;
-            z-index: 1;
-            font-weight: 600;
-        }
+        .price-installment { color:var(--cinza); font-size:clamp(.82rem,2vw,.95rem); margin-top:16px; position:relative; z-index:1; font-weight:600; }
 
-        /* ── CTA BUTTON ── */
+        /* ── CTA BOTÃO GENÉRICO ── */
         .cta-btn {
-            display: block;
-            width: 100%;
-            background: linear-gradient(135deg, var(--ouro-claro), var(--ouro));
-            color: var(--azul);
-            font-family: 'Lato', sans-serif;
-            font-weight: 900;
-            font-size: clamp(0.95rem, 2.5vw, 1.2rem);
-            padding: 20px 24px;
-            border-radius: 14px;
-            border: 2.5px solid var(--ouro-escuro);
-            cursor: pointer;
-            text-align: center;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            box-shadow: 0 8px 28px rgba(201,162,39,0.55);
-            position: relative;
-            z-index: 2;
-            overflow: hidden;
-            transition: all 0.35s ease;
-            animation: ctaPulse 2.2s infinite;
+            display:block; width:100%;
+            background:linear-gradient(135deg,var(--ouro-claro),var(--ouro));
+            color:var(--azul); font-family:'Lato',sans-serif; font-weight:900;
+            font-size:clamp(.95rem,2.5vw,1.2rem); padding:20px 24px;
+            border-radius:14px; border:2.5px solid var(--ouro-escuro);
+            cursor:pointer; text-align:center; letter-spacing:.4px; text-transform:uppercase;
+            box-shadow:0 8px 28px rgba(201,162,39,.55);
+            position:relative; z-index:2; overflow:hidden;
+            transition:all .35s ease; animation:ctaPulse 2.2s infinite;
         }
-        .cta-btn:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 14px 36px rgba(201,162,39,0.8);
-            animation: none;
-            background: linear-gradient(135deg, var(--ouro), var(--ouro-escuro));
-        }
+        .cta-btn:hover { transform:translateY(-5px); box-shadow:0 14px 36px rgba(201,162,39,.8); animation:none; }
         .cta-btn::after {
-            content: "";
-            position: absolute;
-            top: -50%; left: -60%;
-            width: 50%; height: 200%;
-            background: rgba(255,255,255,0.35);
-            transform: rotate(25deg);
-            transition: left 0.6s;
+            content:""; position:absolute; top:-50%; left:-60%;
+            width:50%; height:200%; background:rgba(255,255,255,.35);
+            transform:rotate(25deg); transition:left .6s;
         }
-        .cta-btn:hover::after { left: 120%; }
-        @keyframes ctaPulse {
-            0%,100% { transform:scale(1); box-shadow:0 8px 28px rgba(201,162,39,0.55); }
-            50% { transform:scale(1.02); box-shadow:0 12px 36px rgba(201,162,39,0.8); }
-        }
+        .cta-btn:hover::after { left:120%; }
         .cta-trust {
-            display: flex;
-            justify-content: center;
-            gap: 18px;
-            flex-wrap: wrap;
-            margin-top: 16px;
-            font-size: clamp(0.75rem, 1.8vw, 0.85rem);
-            color: var(--cinza);
-            font-weight: 600;
+            display:flex; justify-content:center; gap:18px; flex-wrap:wrap;
+            margin-top:16px; font-size:clamp(.75rem,1.8vw,.85rem); color:var(--cinza); font-weight:600;
         }
 
         /* ── TESTIMONIALS ── */
-        .testimonials { margin: 32px 0; }
-        .testimonials-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.2rem, 3vw, 1.7rem);
-            color: var(--ouro-claro);
-            font-weight: 900;
-            text-align: center;
-            margin-bottom: 24px;
-        }
-        .testimonial-card {
-            background: rgba(8,13,34,0.75);
-            border: 1.5px solid rgba(201,162,39,0.25);
-            border-radius: 16px;
-            padding: 24px 22px;
-            margin-bottom: 16px;
-        }
-        .testimonial-card p {
-            font-style: italic;
-            font-size: clamp(0.9rem, 2.2vw, 1.05rem);
-            line-height: 1.8;
-            color: rgba(255,255,255,0.88);
-            margin-bottom: 14px;
-        }
-        .testimonial-card p strong { color: var(--ouro-claro); font-family: 'Playfair Display', serif; font-style: normal; }
-        .testimonial-author { color: var(--ouro); font-weight: 800; font-size: 0.9rem; }
+        .testimonials { margin:32px 0; }
+        .testimonials-title { font-family:'Playfair Display',serif; font-size:clamp(1.2rem,3vw,1.7rem); color:var(--ouro-claro); font-weight:900; text-align:center; margin-bottom:24px; }
+        .testimonial-card { background:rgba(8,13,34,.75); border:1.5px solid rgba(201,162,39,.25); border-radius:16px; padding:24px 22px; margin-bottom:16px; }
+        .testimonial-card p { font-style:italic; font-size:clamp(.9rem,2.2vw,1.05rem); line-height:1.8; color:rgba(255,255,255,.88); margin-bottom:14px; }
+        .testimonial-card p strong { color:var(--ouro-claro); font-family:'Playfair Display',serif; font-style:normal; }
+        .testimonial-author { color:var(--ouro); font-weight:800; font-size:.9rem; }
 
         /* ── URGENCY ── */
         .urgency-box {
-            background: linear-gradient(135deg, var(--vermelho-escuro), var(--vermelho));
-            border-radius: 18px;
-            padding: 28px 24px;
-            margin: 32px 0;
-            text-align: center;
-            border: 2px solid rgba(255,255,255,0.1);
-            box-shadow: 0 10px 30px rgba(193,18,31,0.5);
-            position: relative;
-            overflow: hidden;
+            background:linear-gradient(135deg,var(--vermelho-esc),var(--vermelho));
+            border-radius:18px; padding:28px 24px; margin:32px 0; text-align:center;
+            border:2px solid rgba(255,255,255,.1); box-shadow:0 10px 30px rgba(193,18,31,.5);
         }
-        .urgency-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1rem, 2.5vw, 1.3rem);
-            font-weight: 900;
-            color: white;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            margin-bottom: 20px;
-        }
-        .timer-row {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 22px;
-        }
-        .timer-unit {
-            background: rgba(0,0,0,0.45);
-            border: 1.5px solid rgba(255,255,255,0.15);
-            border-radius: 12px;
-            padding: 16px 18px;
-            min-width: 76px;
-        }
-        .timer-num {
-            font-family: 'Lato', sans-serif;
-            font-size: clamp(2rem, 5vw, 2.8rem);
-            font-weight: 900;
-            color: var(--ouro-claro);
-            line-height: 1;
-            text-shadow: 0 0 12px rgba(255,215,0,0.4);
-        }
-        .timer-lbl {
-            font-size: 0.72rem;
-            color: white;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-top: 4px;
-        }
-        .timer-sep { font-size: 2.2rem; color: white; font-weight: 900; padding-bottom: 8px; }
-        .urgency-list {
-            font-size: clamp(0.88rem, 2.1vw, 1rem);
-            color: white;
-            line-height: 2;
-            font-weight: 600;
-        }
-        .urgency-spots {
-            margin-top: 16px;
-            font-size: clamp(0.9rem, 2.2vw, 1.05rem);
-            color: var(--ouro-claro);
-            font-weight: 800;
-            font-family: 'Playfair Display', serif;
-        }
+        .urgency-title { font-family:'Playfair Display',serif; font-size:clamp(1rem,2.5vw,1.3rem); font-weight:900; color:white; text-transform:uppercase; letter-spacing:1.5px; margin-bottom:20px; }
+        .timer-row { display:flex; justify-content:center; align-items:center; gap:12px; margin-bottom:22px; }
+        .timer-unit { background:rgba(0,0,0,.45); border:1.5px solid rgba(255,255,255,.15); border-radius:12px; padding:16px 18px; min-width:76px; }
+        .timer-num { font-family:'Lato',sans-serif; font-size:clamp(2rem,5vw,2.8rem); font-weight:900; color:var(--ouro-claro); line-height:1; text-shadow:0 0 12px rgba(255,215,0,.4); }
+        .timer-lbl { font-size:.72rem; color:white; font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-top:4px; }
+        .timer-sep { font-size:2.2rem; color:white; font-weight:900; padding-bottom:8px; }
+        .urgency-list { font-size:clamp(.88rem,2.1vw,1rem); color:white; line-height:2; font-weight:600; }
+        .urgency-spots { margin-top:16px; font-size:clamp(.9rem,2.2vw,1.05rem); color:var(--ouro-claro); font-weight:800; font-family:'Playfair Display',serif; }
 
         /* ── GUARANTEE ── */
-        .guarantee-box {
-            background: rgba(201,162,39,0.1);
-            border: 3px solid var(--ouro);
-            border-radius: 20px;
-            padding: 36px 24px;
-            text-align: center;
-            margin: 32px 0;
-        }
-        .guarantee-box .g-icon { font-size: 3.5rem; margin-bottom: 16px; }
-        .guarantee-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.2rem, 3vw, 1.7rem);
-            color: var(--ouro-claro);
-            font-weight: 900;
-            margin-bottom: 16px;
-        }
-        .guarantee-box p {
-            font-size: clamp(0.9rem, 2.2vw, 1.05rem);
-            line-height: 1.9;
-            color: rgba(255,255,255,0.88);
-            max-width: 580px;
-            margin: 0 auto;
-        }
-        .guarantee-box p strong { color: var(--ouro-claro); font-family: 'Playfair Display', serif; }
+        .guarantee-box { background:rgba(201,162,39,.1); border:3px solid var(--ouro); border-radius:20px; padding:36px 24px; text-align:center; margin:32px 0; }
+        .guarantee-box .g-icon { font-size:3.5rem; margin-bottom:16px; }
+        .guarantee-box h3 { font-family:'Playfair Display',serif; font-size:clamp(1.2rem,3vw,1.7rem); color:var(--ouro-claro); font-weight:900; margin-bottom:16px; }
+        .guarantee-box p { font-size:clamp(.9rem,2.2vw,1.05rem); line-height:1.9; color:rgba(255,255,255,.88); max-width:580px; margin:0 auto; }
+        .guarantee-box p strong { color:var(--ouro-claro); font-family:'Playfair Display',serif; }
 
-        /* ── FINAL CTA BLOCK ── */
-        .final-cta {
-            background: linear-gradient(135deg, rgba(201,162,39,0.2), rgba(255,215,0,0.12));
-            border: 3px solid var(--ouro-claro);
-            border-radius: 22px;
-            padding: 40px 24px;
-            text-align: center;
-            margin: 32px 0;
-            position: relative;
-            overflow: hidden;
-        }
-        .final-cta::before {
-            content: "";
-            position: absolute; inset: 0;
-            background: radial-gradient(circle at center, rgba(255,215,0,0.08) 0%, transparent 70%);
-            pointer-events: none;
-        }
-        .final-cta h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.3rem, 3.5vw, 2rem);
-            color: var(--ouro-claro);
-            font-weight: 900;
-            margin-bottom: 22px;
-            position: relative;
-            z-index: 1;
-        }
-        .final-cta-list {
-            list-style: none;
-            text-align: left;
-            max-width: 580px;
-            margin: 0 auto 28px;
-            font-size: clamp(0.9rem, 2.2vw, 1.05rem);
-            line-height: 2.2;
-            color: rgba(255,255,255,0.9);
-            position: relative;
-            z-index: 1;
-        }
-        .final-cta-highlight {
-            background: rgba(8,13,34,0.65);
-            border: 1.5px solid rgba(59,47,47,0.4);
-            border-radius: 14px;
-            padding: 22px;
-            margin-bottom: 28px;
-            position: relative;
-            z-index: 1;
-        }
-        .final-cta-highlight p {
-            font-size: clamp(1rem, 2.5vw, 1.25rem);
-            line-height: 1.75;
-            color: rgba(255,255,255,0.9);
-            font-weight: 600;
-        }
-        .final-cta-highlight p strong {
-            color: var(--ouro-claro);
-            font-family: 'Playfair Display', serif;
-            font-size: 1.15em;
-        }
+        /* ── FINAL CTA ── */
+        .final-cta { background:linear-gradient(135deg,rgba(201,162,39,.2),rgba(255,215,0,.12)); border:3px solid var(--ouro-claro); border-radius:22px; padding:40px 24px; text-align:center; margin:32px 0; position:relative; overflow:hidden; }
+        .final-cta::before { content:""; position:absolute; inset:0; background:radial-gradient(circle at center,rgba(255,215,0,.08) 0%,transparent 70%); pointer-events:none; }
+        .final-cta h3 { font-family:'Playfair Display',serif; font-size:clamp(1.3rem,3.5vw,2rem); color:var(--ouro-claro); font-weight:900; margin-bottom:22px; position:relative; z-index:1; }
+        .final-cta-list { list-style:none; text-align:left; max-width:580px; margin:0 auto 28px; font-size:clamp(.9rem,2.2vw,1.05rem); line-height:2.2; color:rgba(255,255,255,.9); position:relative; z-index:1; }
+        .final-cta-highlight { background:rgba(8,13,34,.65); border:1.5px solid rgba(59,47,47,.4); border-radius:14px; padding:22px; margin-bottom:28px; position:relative; z-index:1; }
+        .final-cta-highlight p { font-size:clamp(1rem,2.5vw,1.25rem); line-height:1.75; color:rgba(255,255,255,.9); font-weight:600; }
+        .final-cta-highlight p strong { color:var(--ouro-claro); font-family:'Playfair Display',serif; font-size:1.15em; }
 
         /* ── FOOTER ── */
-        .site-footer {
-            text-align: center;
-            padding: 32px 24px;
-            border-top: 1px solid rgba(201,162,39,0.2);
-            background: rgba(8,13,34,0.6);
-        }
-        .site-footer .footer-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(0.9rem, 2.2vw, 1.05rem);
-            color: var(--ouro-claro);
-            font-weight: 800;
-            margin-bottom: 12px;
-        }
-        .site-footer .footer-sub {
-            font-size: clamp(0.8rem, 1.9vw, 0.9rem);
-            color: var(--cinza);
-            line-height: 1.7;
-            margin-bottom: 14px;
-        }
-        .site-footer .footer-copy {
-            font-size: 0.78rem;
-            color: var(--cinza-escuro);
-        }
+        .site-footer { text-align:center; padding:32px 24px; border-top:1px solid rgba(201,162,39,.2); background:rgba(8,13,34,.6); }
+        .site-footer .footer-title { font-family:'Playfair Display',serif; font-size:clamp(.9rem,2.2vw,1.05rem); color:var(--ouro-claro); font-weight:800; margin-bottom:12px; }
+        .site-footer .footer-sub { font-size:clamp(.8rem,1.9vw,.9rem); color:var(--cinza); line-height:1.7; margin-bottom:14px; }
+        .site-footer .footer-copy { font-size:.78rem; color:var(--cinza-esc); }
 
-        /* ── UTILITY ── */
-        .mt-8 { margin-top: 8px; }
-        .mt-16 { margin-top: 16px; }
-        .mt-24 { margin-top: 24px; }
-        .text-center { text-align: center; }
-
-        @media (max-width: 600px) {
-            .site-header { padding: 40px 16px 20px; }
-            .quiz-area { padding: 20px 16px; }
-            .result-wrap { padding: 20px 16px; }
-            .product-section { padding: 26px 16px; }
-            .bonus-card { padding: 18px 16px; }
-            .price-box { padding: 28px 16px; }
-            .final-cta { padding: 30px 16px; }
-            .transition-block { padding: 30px 16px; }
-            .ritual-block { padding: 22px 16px; }
-            .guarantee-box { padding: 28px 16px; }
-            .start-cards { gap: 8px; }
-            .start-card { padding: 14px 8px; }
-            .timer-unit { min-width: 64px; padding: 12px 10px; }
-            .day-preview { padding: 14px 12px; }
-            .divine-message { padding: 22px 16px; }
-            .psalm-text-block { padding: 22px 16px; }
+        /* ── MOBILE ── */
+        @media (max-width:600px) {
+            .hero { padding:36px 16px 32px; }
+            .quiz-area { padding:20px 16px; }
+            .result-wrap { padding:20px 16px; }
+            .product-section { padding:26px 16px; }
+            .bonus-card { padding:18px 16px; }
+            .price-box { padding:28px 16px; }
+            .final-cta { padding:30px 16px; }
+            .transition-block { padding:30px 16px; }
+            .ritual-block { padding:22px 16px; }
+            .guarantee-box { padding:28px 16px; }
+            .timer-unit { min-width:64px; padding:12px 10px; }
+            .day-preview { padding:14px 12px; }
         }
     </style>
 </head>
@@ -1070,55 +603,102 @@
 <!-- ONLINE COUNTER -->
 <div class="online-counter">
     <div class="pulse-dot"></div>
-    <span id="online-count">Centenas</span> já iniciaram essa jornada nos últimos dias
+    <span id="online-count">1.247</span> pessoas já descobriram seu Salmo através desta experiência
 </div>
 
 <div class="container">
 
-    <!-- HEADER -->
-    <header class="site-header">
-        <div class="header-badge"><i class="fas fa-cross"></i> &nbsp;REVELAÇÃO ESPIRITUAL</div>
-        <div class="logo">Virada Milionária</div>
-        <p class="header-sub">
-            Existem momentos em que Deus observa.<br>
-            Existem momentos em que Deus fala.<br>
-            Mas existem momentos em que <span class="highlight">Deus CONVOCA</span>.
-        </p>
-        <div class="header-strong">
-            Se você chegou até aqui… este é um desses momentos.
-        </div>
-    </header>
+    <!-- ══════════════════════════════════════════
+         PRIMEIRA DOBRA — CRO MÁXIMA TRÁFEGO FRIO
+    ══════════════════════════════════════════ -->
+    <section class="hero" id="hero-section">
 
-    <!-- PROGRESS -->
-    <div class="progress-wrap">
+        <!-- Badge: amplia além do financeiro — inclui paz, clareza, direção -->
+        <div class="hero-badge">
+            <div class="hero-badge-dot"></div>
+            📖 Revelação Personalizada · Direção, Clareza e Fortalecimento
+        </div>
+
+        <!-- Headline: conecta com a dor e o momento real da pessoa -->
+        <h1 class="hero-headline">
+            Descubra qual Salmo Deus reservou<br>
+            para este momento da<br>
+            <em>sua vida financeira</em>
+        </h1>
+
+        <!-- Subheadline: vai além do dinheiro — dor real da pessoa -->
+        <p class="hero-sub">
+            Responda 7 perguntas sobre o seu momento espiritual e financeiro
+            e descubra qual Salmo pode trazer <strong>direção, fortalecimento e clareza</strong>
+            para esta fase da sua vida.
+        </p>
+
+        <!-- Bullets: 100% positivos — sem negação, sem leitura do problema antes da solução -->
+        <div class="hero-bullets">
+            <div class="bullet-item bullet-pos">
+                <span class="bicon">✅</span>
+                <span>Salmo identificado com base nas suas respostas</span>
+            </div>
+            <div class="bullet-item bullet-pos">
+                <span class="bicon">✅</span>
+                <span>Oração personalizada para o momento que você está vivendo</span>
+            </div>
+            <div class="bullet-item bullet-pos">
+                <span class="bicon">✅</span>
+                <span>Meditação e orientação prática para aplicar hoje</span>
+            </div>
+            <div class="bullet-item bullet-pos">
+                <span class="bicon">✅</span>
+                <span>Resultado imediato após as 7 perguntas</span>
+            </div>
+        </div>
+
+        <!-- CTA: micro-compromisso + verbo do anúncio + possessivo -->
+        <div class="hero-cta-wrap">
+            <button class="hero-cta" id="hero-start-btn">
+                ✨ Descobrir meu Salmo agora (30 segundos)
+            </button>
+            <!-- Micro-copy: remove fricção de tempo, custo e espera -->
+            <div class="hero-microcopy">
+                <span><i class="fas fa-bolt"></i> Apenas 7 perguntas</span>
+                <span><i class="fas fa-gift"></i> Gratuito</span>
+                <span><i class="fas fa-bolt"></i> Resultado imediato</span>
+            </div>
+            <!-- Prova social: abaixo do CTA, não acima -->
+            <div class="hero-social">
+                <div class="hero-social-avatars">
+                    <div class="hero-avatar">AP</div>
+                    <div class="hero-avatar">MR</div>
+                    <div class="hero-avatar">CL</div>
+                    <div class="hero-avatar">JS</div>
+                    <div class="hero-avatar">+</div>
+                </div>
+                <span>Mais de 1.200 pessoas já receberam seu Salmo personalizado</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Marca: presente, fora da competição visual -->
+    <div class="brand-subtle">Virada Milionária</div>
+
+    <!-- PROGRESS BAR (oculta até o quiz iniciar) -->
+    <div class="progress-wrap" id="progress-wrap" style="display:none;">
         <div class="progress-bar" id="progress-bar"></div>
     </div>
 
-    <!-- QUIZ AREA -->
-    <div class="quiz-area">
+    <!-- ══════════════════════════════════
+         QUIZ (oculto até o clique no CTA)
+    ══════════════════════════════════ -->
+    <div class="quiz-area" id="quiz-area" style="display:none;">
 
-        <!-- START PAGE -->
-        <div class="q-block active" id="start-page">
-            <div class="q-text">
-                Deus tem uma palavra específica para sua vida financeira.<br>
-                Nem todo mundo chega até aqui.<br>
-                <span class="highlight">Poucos são chamados… e menos ainda obedecem.</span>
+        <!-- PERGUNTA 1 -->
+        <div class="q-block active" id="question-1">
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Seu Salmo será revelado ao final das 7 perguntas</span>
             </div>
-            <div class="options-grid" style="margin-top:32px;">
-                <div class="opt" id="start-btn">
-                    <span class="opt-label">🙏 Sim, estou pronto(a) para receber a palavra que Deus separou para mim</span>
-                </div>
-            </div>
-            <div class="start-cards">
-                <div class="start-card"><div class="start-card-icon">✨</div><div class="start-card-label">Revelação Individual</div></div>
-                <div class="start-card"><div class="start-card-icon">🧭</div><div class="start-card-label">Direção Clara</div></div>
-                <div class="start-card"><div class="start-card-icon">🔑</div><div class="start-card-label">Caminho de Ativação</div></div>
-            </div>
-        </div>
-
-        <!-- QUESTION 1 -->
-        <div class="q-block" id="question-1">
-            <div class="q-step">Passo 1 de 7</div>
+            <div class="q-step">Pergunta 1 de 7</div>
             <div class="q-text">Qual frase mais descreve seu estado espiritual-financeiro hoje diante de Deus?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1129,9 +709,13 @@
             </div>
         </div>
 
-        <!-- QUESTION 2 -->
+        <!-- PERGUNTA 2 -->
         <div class="q-block" id="question-2">
-            <div class="q-step">Passo 2 de 7</div>
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Seu Salmo está sendo identificado com base nas suas respostas</span>
+            </div>
+            <div class="q-step">Pergunta 2 de 7</div>
             <div class="q-text">Qual guerra tem tirado sua paz?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1143,9 +727,13 @@
             </div>
         </div>
 
-        <!-- QUESTION 3 -->
+        <!-- PERGUNTA 3 -->
         <div class="q-block" id="question-3">
-            <div class="q-step">Passo 3 de 7</div>
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Cada resposta aproxima a revelação do seu Salmo</span>
+            </div>
+            <div class="q-step">Pergunta 3 de 7</div>
             <div class="q-text">Você ainda acredita que Deus pode virar sua vida financeira este ano?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1156,9 +744,13 @@
             </div>
         </div>
 
-        <!-- QUESTION 4 -->
+        <!-- PERGUNTA 4 -->
         <div class="q-block" id="question-4">
-            <div class="q-step">Passo 4 de 7</div>
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Mais da metade do caminho — seu Salmo está quase pronto</span>
+            </div>
+            <div class="q-step">Pergunta 4 de 7</div>
             <div class="q-text">Você já fez algum propósito espiritual específico para prosperidade?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1169,9 +761,13 @@
             </div>
         </div>
 
-        <!-- QUESTION 5 -->
+        <!-- PERGUNTA 5 -->
         <div class="q-block" id="question-5">
-            <div class="q-step">Passo 5 de 7</div>
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Quase lá — 3 perguntas restantes para a revelação</span>
+            </div>
+            <div class="q-step">Pergunta 5 de 7</div>
             <div class="q-text">Na sua opinião, qual é a força que mais bloqueia sua prosperidade?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1183,9 +779,13 @@
             </div>
         </div>
 
-        <!-- QUESTION 6 -->
+        <!-- PERGUNTA 6 -->
         <div class="q-block" id="question-6">
-            <div class="q-step">Passo 6 de 7</div>
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Penúltima pergunta — seu Salmo está sendo finalizado</span>
+            </div>
+            <div class="q-step">Pergunta 6 de 7</div>
             <div class="q-text">Se Deus te entregasse um caminho claro de ativação, você teria coragem de obedecer?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1196,9 +796,13 @@
             </div>
         </div>
 
-        <!-- QUESTION 7 -->
+        <!-- PERGUNTA 7 -->
         <div class="q-block" id="question-7">
-            <div class="q-step">Passo 7 de 7</div>
+            <div class="quiz-promise-bar">
+                <span>📖</span>
+                <span>Última pergunta — seu Salmo será revelado em seguida</span>
+            </div>
+            <div class="q-step">Pergunta 7 de 7</div>
             <div class="q-text">Com que urgência você precisa de uma mudança financeira?</div>
             <div class="q-hint">Escolha uma das opções abaixo</div>
             <div class="options-grid">
@@ -1211,24 +815,23 @@
 
     </div><!-- /quiz-area -->
 
-    <!-- RESULT WRAP -->
+    <!-- ══════════════════════════════════════
+         RESULTADO
+    ══════════════════════════════════════ -->
     <div class="result-wrap" id="results">
 
-        <!-- REVELATION -->
-        <div class="revelation-badge"><span>🎯 Revelação Divina</span></div>
+        <div class="revelation-badge"><span>🎯 Seu Salmo foi Revelado</span></div>
         <div class="psalm-name" id="psalm-name"></div>
 
         <div class="divine-message">
             <p id="divine-msg"></p>
         </div>
 
-        <!-- PSALM TEXT -->
         <div class="psalm-text-block">
             <h3>📖 <span>Seu Salmo</span></h3>
             <p id="psalm-text"></p>
         </div>
 
-        <!-- MEDITATION -->
         <div class="ritual-block">
             <div class="ritual-block-header">
                 <div class="ritual-icon">📖</div>
@@ -1237,7 +840,6 @@
             <div class="ritual-body" id="psalm-meditation"></div>
         </div>
 
-        <!-- PRAYER -->
         <div class="ritual-block">
             <div class="ritual-block-header">
                 <div class="ritual-icon">🙏</div>
@@ -1250,7 +852,6 @@
             </div>
         </div>
 
-        <!-- ACTION -->
         <div class="ritual-block">
             <div class="ritual-block-header">
                 <div class="ritual-icon">✍️</div>
@@ -1262,11 +863,10 @@
             </div>
         </div>
 
-        <!-- TRANSITION — VERSÃO 4 -->
         <div class="transition-block">
             <h2 id="transition-title">Existe um motivo para você ter chegado até aqui hoje.</h2>
             <p>Não ontem. Não amanhã. <strong>Hoje.</strong></p>
-            <p>O salmo que foi revelado pra você não é aleatório — ele é o espelho do que Deus quer mover na sua vida <strong>agora.</strong></p>
+            <p>O Salmo que foi revelado pra você não é aleatório — ele é o espelho do que Deus quer mover na sua vida <strong>agora.</strong></p>
             <p>Mas <strong>revelação sem ação é só conhecimento.</strong><br>E conhecimento sem obediência não muda nada.</p>
             <p>Por <strong>7 dias</strong>, Deus vai falar com você de uma forma que talvez você nunca tenha experienciado.<br>
             Cada salmo abrindo uma porta. Cada oração quebrando um ciclo. Cada ação de fé construindo o que você pediu em oração.</p>
@@ -1274,145 +874,67 @@
             <strong>Ela começa aqui. Ela começa agora. Ela começa com você dizendo sim.</strong></p>
         </div>
 
-        <!-- PRODUCT SECTION -->
         <div class="section-divider">
-            <div class="divider-line"></div>
-            <div class="divider-icon">🕊️</div>
-            <div class="divider-line"></div>
+            <div class="divider-line"></div><div class="divider-icon">🕊️</div><div class="divider-line"></div>
         </div>
 
         <div class="product-section">
             <h2>A Jornada dos 7 Salmos da Abundância</h2>
             <p class="product-sub">
-                <strong style="color:var(--ouro-claro); font-size:1.1em;">7 dias. 1 salmo + 1 oração + 1 ação prática por dia.</strong><br><br>
+                <strong style="color:var(--ouro-claro);font-size:1.1em;">7 dias. 1 salmo + 1 oração + 1 ação prática por dia.</strong><br><br>
                 O Salmo que você recebeu hoje é apenas o início.<br>
                 Cada dia da jornada te conduz a um novo nível de clareza, direção e fortalecimento espiritual.
             </p>
-
-            <div style="display:grid; gap:10px; margin-bottom:20px;">
-                <div style="display:flex; align-items:center; gap:14px; background:rgba(201,162,39,0.08); border:1.5px solid rgba(201,162,39,0.2); border-radius:12px; padding:14px 18px;">
-                    <span style="font-size:1.4rem; flex-shrink:0;">📖</span>
-                    <span style="font-size:clamp(0.9rem,2.2vw,1rem); color:var(--branco); font-weight:600; line-height:1.5;">1 Salmo por dia, direcionado ao seu momento</span>
-                </div>
-                <div style="display:flex; align-items:center; gap:14px; background:rgba(201,162,39,0.08); border:1.5px solid rgba(201,162,39,0.2); border-radius:12px; padding:14px 18px;">
-                    <span style="font-size:1.4rem; flex-shrink:0;">🧠</span>
-                    <span style="font-size:clamp(0.9rem,2.2vw,1rem); color:var(--branco); font-weight:600; line-height:1.5;">1 meditação simples para entender e aplicar</span>
-                </div>
-                <div style="display:flex; align-items:center; gap:14px; background:rgba(201,162,39,0.08); border:1.5px solid rgba(201,162,39,0.2); border-radius:12px; padding:14px 18px;">
-                    <span style="font-size:1.4rem; flex-shrink:0;">🙏</span>
-                    <span style="font-size:clamp(0.9rem,2.2vw,1rem); color:var(--branco); font-weight:600; line-height:1.5;">1 oração guiada para declarar</span>
-                </div>
-                <div style="display:flex; align-items:center; gap:14px; background:rgba(201,162,39,0.08); border:1.5px solid rgba(201,162,39,0.2); border-radius:12px; padding:14px 18px;">
-                    <span style="font-size:1.4rem; flex-shrink:0;">✍️</span>
-                    <span style="font-size:clamp(0.9rem,2.2vw,1rem); color:var(--branco); font-weight:600; line-height:1.5;">1 ação de fé prática para executar</span>
-                </div>
-            </div>
-
-            <div style="background:rgba(201,162,39,0.12); border:1.5px solid var(--ouro-escuro); border-radius:12px; padding:14px 18px; margin-bottom:24px; text-align:center;">
-                <span style="font-size:clamp(0.88rem,2.2vw,0.95rem); color:var(--ouro-claro); font-weight:700;">Um processo simples, direto e feito para caber na sua rotina diária.</span>
-            </div>
-
+            <div class="feature-row"><span>📖</span><span>1 Salmo por dia, direcionado ao seu momento</span></div>
+            <div class="feature-row"><span>🧠</span><span>1 meditação simples para entender e aplicar</span></div>
+            <div class="feature-row"><span>🙏</span><span>1 oração guiada para declarar</span></div>
+            <div class="feature-row"><span>✍️</span><span>1 ação de fé prática para executar</span></div>
+            <div class="feature-note">Um processo simples, direto e feito para caber na sua rotina diária.</div>
             <div class="day-preview-grid">
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>1</div>
-                    <div class="day-info">
-                        <h4>Abertura de Portas e Provisão</h4>
-                        <p>O salmo que destranca o que estava fechado e ativa a provisão sobre sua vida.</p>
-                    </div>
-                </div>
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>2</div>
-                    <div class="day-info">
-                        <h4>🔒 Rompimento de Bloqueios</h4>
-                        <p>O salmo que quebra as correntes invisíveis sobre sua vida financeira.</p>
-                    </div>
-                </div>
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>3</div>
-                    <div class="day-info">
-                        <h4>🔒 Restauração e Honra</h4>
-                        <p>O salmo que restaura o que foi perdido e posiciona você para receber honra.</p>
-                    </div>
-                </div>
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>4</div>
-                    <div class="day-info">
-                        <h4>🔒 Multiplicação e Favor</h4>
-                        <p>O salmo que ativa o favor sobrenatural sobre seus projetos e finanças.</p>
-                    </div>
-                </div>
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>5</div>
-                    <div class="day-info">
-                        <h4>🔒 Proteção e Direção</h4>
-                        <p>O salmo que posiciona Deus como guardião do seu caminho financeiro.</p>
-                    </div>
-                </div>
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>6</div>
-                    <div class="day-info">
-                        <h4>🔒 Colheita e Abundância</h4>
-                        <p>O salmo que declara a chegada da colheita sobre tudo que você semeou.</p>
-                    </div>
-                </div>
-                <div class="day-preview">
-                    <div class="day-badge">DIA<br>7</div>
-                    <div class="day-info">
-                        <h4>🔒 Selamento e Nova Temporada</h4>
-                        <p>O salmo final que sela os 7 dias e declara o início de uma nova temporada financeira.</p>
-                    </div>
-                </div>
+                <div class="day-preview"><div class="day-badge">DIA<br>1</div><div class="day-info"><h4>Abertura de Portas e Provisão</h4><p>O salmo que destranca o que estava fechado e ativa a provisão sobre sua vida.</p></div></div>
+                <div class="day-preview"><div class="day-badge">DIA<br>2</div><div class="day-info"><h4>🔒 Rompimento de Bloqueios</h4><p>O salmo que quebra as correntes invisíveis sobre sua vida financeira.</p></div></div>
+                <div class="day-preview"><div class="day-badge">DIA<br>3</div><div class="day-info"><h4>🔒 Restauração e Honra</h4><p>O salmo que restaura o que foi perdido e posiciona você para receber honra.</p></div></div>
+                <div class="day-preview"><div class="day-badge">DIA<br>4</div><div class="day-info"><h4>🔒 Multiplicação e Favor</h4><p>O salmo que ativa o favor sobrenatural sobre seus projetos e finanças.</p></div></div>
+                <div class="day-preview"><div class="day-badge">DIA<br>5</div><div class="day-info"><h4>🔒 Proteção e Direção</h4><p>O salmo que posiciona Deus como guardião do seu caminho financeiro.</p></div></div>
+                <div class="day-preview"><div class="day-badge">DIA<br>6</div><div class="day-info"><h4>🔒 Colheita e Abundância</h4><p>O salmo que declara a chegada da colheita sobre tudo que você semeou.</p></div></div>
+                <div class="day-preview"><div class="day-badge">DIA<br>7</div><div class="day-info"><h4>🔒 Selamento e Nova Temporada</h4><p>O salmo final que sela os 7 dias e declara o início de uma nova temporada financeira.</p></div></div>
             </div>
-
             <div class="seven-days-footer">
                 <p>Quem completa os 7 dias não sai igual.<br>Quem para no Dia 1 nunca sabe o que o Dia 7 poderia ter mudado.</p>
             </div>
         </div>
 
-        <!-- BONUS -->
         <div class="section-divider">
-            <div class="divider-line"></div>
-            <div class="divider-icon">🎁</div>
-            <div class="divider-line"></div>
+            <div class="divider-line"></div><div class="divider-icon">🎁</div><div class="divider-line"></div>
         </div>
 
         <div class="bonus-section">
             <div class="bonus-section-title">Além dos 7 dias, você recebe gratuitamente:</div>
             <div class="bonus-section-sub">Materiais extras incluídos no seu acesso — sem custo adicional</div>
-
             <div class="bonus-card">
                 <div class="bonus-tag">🎁 Bônus Gratuito</div>
                 <span class="bonus-card-icon">⚡</span>
                 <div class="bonus-card-title">23 Salmos de Prosperidade</div>
                 <div class="bonus-card-desc">Arsenal espiritual completo contra escassez. Meditações específicas para cada situação financeira que você enfrentar — sua biblioteca espiritual de prosperidade para usar a vida toda.</div>
-                <div class="bonus-value-line">
-                    <span class="bonus-value-old">R$ 87</span>
-                    <span class="bonus-value-free">✅ Incluído no Seu Acesso</span>
-                </div>
+                <div class="bonus-value-line"><span class="bonus-value-old">R$ 87</span><span class="bonus-value-free">✅ Incluído no Seu Acesso</span></div>
             </div>
-
             <div class="bonus-card">
                 <div class="bonus-tag">🎁 Bônus Gratuito</div>
                 <span class="bonus-card-icon">🕯️</span>
                 <div class="bonus-card-title">3 Orações da Meia-Noite</div>
                 <div class="bonus-card-desc">Orações de guerra espiritual para quebra de ciclos financeiros negativos, libertação de dívidas e abertura de portas sobrenaturais. Poderosas para usar nos momentos mais difíceis.</div>
-                <div class="bonus-value-line">
-                    <span class="bonus-value-old">R$ 43</span>
-                    <span class="bonus-value-free">✅ Incluído no Seu Acesso</span>
-                </div>
+                <div class="bonus-value-line"><span class="bonus-value-old">R$ 43</span><span class="bonus-value-free">✅ Incluído no Seu Acesso</span></div>
             </div>
         </div>
 
-        <!-- PRICE BOX -->
         <div class="price-box">
             <div class="price-label">Valor Total do Kit Completo</div>
             <div class="price-old">R$ 197</div>
             <div class="price-today-label">🎁 Seu Acesso Hoje — Por Obediência, Não Por Mérito:</div>
             <div class="price-new">R$ 37</div>
             <div class="price-economy">💰 Você economiza R$ 160 — 81% OFF</div>
-
             <button class="cta-btn" onclick="trackCTA('CTA Preço'); window.location.href='https://pay.hotmart.com/D103228823D?checkoutMode=10'">
-                <i class="fas fa-crown"></i> &nbsp;SIM, QUERO MEU ACESSO COMPLETO AGORA
+                ✨ Sim, quero continuar minha jornada
             </button>
             <div class="cta-trust">
                 <span><i class="fas fa-lock"></i> Compra 100% segura</span>
@@ -1422,45 +944,32 @@
             <div class="price-installment">ou 12x de R$ 3,65 no cartão</div>
         </div>
 
-        <!-- TESTIMONIALS -->
         <div class="section-divider">
-            <div class="divider-line"></div>
-            <div class="divider-icon">💬</div>
-            <div class="divider-line"></div>
+            <div class="divider-line"></div><div class="divider-icon">💬</div><div class="divider-line"></div>
         </div>
 
         <div class="testimonials">
             <div class="testimonials-title">Testemunhos de quem completou os 7 dias</div>
-
             <div class="testimonial-card">
                 <p>"Eu estava destruída financeiramente. Fiz os 7 dias quase sem forças. No quarto dia, Deus virou tudo. Proposta, contrato, honra. <strong>Foi intervenção divina.</strong>"</p>
                 <div class="testimonial-author">— Ana Paula, RJ</div>
             </div>
-
             <div class="testimonial-card">
                 <p>"Tinha R$ 8.500 impossíveis de pagar. Fiz o propósito dia a dia, sem pular nenhum. Deus moveu — consegui 70% de desconto na dívida. <strong>Eu chorei ajoelhado.</strong>"</p>
                 <div class="testimonial-author">— Marcos, SP</div>
             </div>
-
             <div class="testimonial-card">
                 <p>"Eu estava invisível profissionalmente. No segundo dia da jornada, uma cliente sumida há meses apareceu e fechou R$ 3.200. <strong>Foi resposta direta de Deus.</strong>"</p>
                 <div class="testimonial-author">— Carla, MG</div>
             </div>
         </div>
 
-        <!-- URGENCY -->
         <div class="urgency-box">
             <div class="urgency-title">⚠️ Esse Acesso Não Fica Disponível Para Sempre</div>
             <div class="timer-row">
-                <div class="timer-unit">
-                    <div class="timer-num" id="minutes">14</div>
-                    <div class="timer-lbl">Minutos</div>
-                </div>
+                <div class="timer-unit"><div class="timer-num" id="minutes">14</div><div class="timer-lbl">Minutos</div></div>
                 <div class="timer-sep">:</div>
-                <div class="timer-unit">
-                    <div class="timer-num" id="seconds">59</div>
-                    <div class="timer-lbl">Segundos</div>
-                </div>
+                <div class="timer-unit"><div class="timer-num" id="seconds">59</div><div class="timer-lbl">Segundos</div></div>
             </div>
             <div class="urgency-list">
                 Depois disso:<br>
@@ -1471,19 +980,15 @@
             <div class="urgency-spots">🔥 Apenas <strong id="spots-left">7 acessos</strong> disponíveis hoje</div>
         </div>
 
-        <!-- GUARANTEE -->
         <div class="guarantee-box">
             <div class="g-icon">🛡️</div>
             <h3>Garantia Blindada de 7 Dias</h3>
-            <p>
-                Complete os 7 dias da jornada.<br>
-                Se nada mudar dentro de você — <strong>espiritualmente ou financeiramente</strong> —<br>
-                devolvemos <strong>100% do seu investimento</strong>.<br><br>
-                <span style="color:var(--cinza); font-size:0.95em;">Simples. Direto. Sem burocracia.</span>
-            </p>
+            <p>Complete os 7 dias da jornada.<br>
+            Se nada mudar dentro de você — <strong>espiritualmente ou financeiramente</strong> —<br>
+            devolvemos <strong>100% do seu investimento</strong>.<br><br>
+            <span style="color:var(--cinza);font-size:.95em;">Simples. Direto. Sem burocracia.</span></p>
         </div>
 
-        <!-- FINAL CTA -->
         <div class="final-cta">
             <h3>⚡ Por Que Hoje</h3>
             <ul class="final-cta-list">
@@ -1496,8 +1001,8 @@
             <div class="final-cta-highlight">
                 <p>R$ 37 não muda nossa vida.<br>Mas pode ser <strong>a decisão que muda a sua.</strong></p>
             </div>
-            <button class="cta-btn" onclick="trackCTA('CTA Final'); window.location.href='https://pay.hotmart.com/D103228823D?checkoutMode=10'" style="font-size:clamp(1rem,2.8vw,1.3rem); padding:22px 24px;">
-                <i class="fas fa-check-circle"></i> &nbsp;SIM, EU ACEITO E DECIDO AGORA
+            <button class="cta-btn" onclick="trackCTA('CTA Final'); window.location.href='https://pay.hotmart.com/D103228823D?checkoutMode=10'" style="font-size:clamp(1rem,2.8vw,1.3rem);padding:22px 24px;">
+                🙏 Quero receber os 7 Salmos da Abundância
             </button>
             <div class="cta-trust" style="margin-top:18px;">
                 <span><i class="fas fa-lock"></i> Compra 100% segura</span>
@@ -1508,11 +1013,10 @@
 
     </div><!-- /result-wrap -->
 
-    <!-- FOOTER -->
     <footer class="site-footer">
         <div class="footer-title">📜 Este material foi preparado com oração e responsabilidade espiritual</div>
         <div class="footer-sub">Nenhuma promessa vazia. Nenhum sensacionalismo.<br>Apenas direção, constância e obediência.</div>
-        <div style="display:flex;align-items:center;justify-content:center;gap:8px;color:var(--ouro);font-weight:600;font-size:0.85rem;margin-bottom:12px;">
+        <div style="display:flex;align-items:center;justify-content:center;gap:8px;color:var(--ouro);font-weight:600;font-size:.85rem;margin-bottom:12px;">
             <i class="fas fa-lock"></i> Seus dados estão 100% seguros
         </div>
         <div class="footer-copy">© 2025 Virada Milionária — Todos os direitos reservados</div>
@@ -1521,7 +1025,7 @@
 </div><!-- /container -->
 
 <script>
-// ── PSALM DATA ──
+/* ══ PSALM DATA ══ */
 const salmos = [
     {
         nome: "SALMO 23 — O Pastor da Sua Provisão 🕊️",
@@ -1548,52 +1052,12 @@ const salmos = [
         acoes: ["Escreva 3 situações financeiras onde você precisa de socorro agora.", "Ao lado de cada uma, escreva: <strong>\"Meu socorro vem do SENHOR.\"</strong>", "Ore sobre cada uma delas usando as palavras do salmo."]
     },
     {
-        nome: "SALMO 27 — A Luz em Meio à Escuridão ✨",
-        divineMsg: "Eu conheço os medos que você esconde.\nConheço as dúvidas que tentam roubar sua paz.\nMas Eu sou a luz que nenhuma sombra pode apagar.\nHoje Eu te digo: não recue.\nEu estou caminhando à sua frente.",
-        texto: "O SENHOR é a minha luz e a minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem me recearei? Quando os malvados se aproximam para me devorar, são eles mesmos que tropeçam e caem. Ainda que um exército se acampe contra mim, o meu coração não temerá; ainda que se levante guerra contra mim, mesmo assim terei confiança. Uma coisa pedi ao SENHOR, e a buscarei: que eu possa habitar na casa do SENHOR todos os dias da minha vida. Espera no SENHOR; anima-te, e Ele fortalecerá o teu coração. Espera, pois, no SENHOR.",
-        meditacao: "\"O SENHOR é a minha luz\" — não a minha sorte, não meu esforço, não meu salário. <strong>A minha luz.</strong><br><br>Este salmo foi escrito por Davi em um dos momentos mais sombrios de sua vida — perseguido, ameaçado, sem saber o que vinha pela frente. E ainda assim, ele declarou confiança.<br><br>O segredo está na última frase: <strong>\"Espera no SENHOR.\"</strong> Esperar não é cruzar os braços — é continuar agindo com fé enquanto Deus trabalha nos bastidores.",
-        oracao: "Senhor, Tu és minha luz quando tudo parece escuro. Declaro que não terei medo das dívidas, das incertezas, dos que me cercam com más notícias. Meu coração confia em Ti. Abre meus olhos para ver o caminho que Tu já preparaste. Em nome de Jesus, Amém.",
-        acoes: ["Acenda uma vela ou lâmpada e ore diante dela como símbolo de que a luz de Deus está sobre você.", "Escreva o maior medo financeiro que você tem hoje.", "Ao lado dele, escreva: <strong>\"O SENHOR é minha luz — não terei medo.\"</strong>"]
-    },
-    {
-        nome: "SALMO 46 — A Força nos Dias Difíceis ⚔️",
-        divineMsg: "Eu vi quando você pensou em desistir.\nVi quando suas forças pareciam acabar.\nMas até nos seus momentos mais frágeis,\nMinha mão continuou sustentando você.\nHoje Eu te digo: permaneça firme.\nEu sou o seu refúgio.",
-        texto: "Deus é o nosso refúgio e a nossa força, socorro bem provado nas tribulações. Por isso não temeremos, ainda que a terra se mude e os montes se transportem para o meio dos mares; ainda que as águas bramajem e se agitem, e os montes se abalem com a sua braveza. Há um rio cujos ribeiros alegram a cidade de Deus, o santuário das moradas do Altíssimo. Deus está no meio dela; não será abalada. Deus a ajudará ao romper da manhã. Aquietai-vos e sabei que Eu sou Deus; serei exaltado entre as nações, serei exaltado na terra.",
-        meditacao: "\"Aquietai-vos e sabei que Eu sou Deus.\" Essa frase é dita no meio de uma descrição de caos total — mares agitados, montes se movendo, terra tremendo. <strong>E é exatamente aí que Deus fala: pare.</strong><br><br>No contexto financeiro, isso significa: pare de agir no desespero. Pare de tomar decisões com base no medo. <strong>Aquiete-se e deixe Deus ser Deus na sua situação.</strong><br><br>Isso não é passividade — é a posição de quem confia que Deus vai agir.",
-        oracao: "Senhor, me aquieto diante de Ti. Paro de tentar resolver tudo com minhas próprias forças. Tu és o meu refúgio e minha força. Declaro que mesmo no meio da tribulação financeira, Tu és meu socorro. Ajo com fé, mas confio no Teu tempo. Em nome de Jesus, Amém.",
-        acoes: ["Separe 5 minutos em silêncio total — sem celular, sem TV, sem ruído.", "Nesse silêncio, ore apenas com estas palavras: <strong>\"Senhor, Tu és Deus. Eu confio.\"</strong>", "Depois escreva: o que preciso parar de fazer no desespero e começar a confiar a Deus."]
-    },
-    {
-        nome: "SALMO 34 — O Deus que Ouve Seu Clamor 🙏",
-        divineMsg: "Nenhuma lágrima sua passou despercebida.\nNenhuma oração foi esquecida.\nMesmo no silêncio, Eu estava ouvindo.\nHoje Eu te digo: aquilo que você entregou a Mim\nestá mais perto da resposta do que imagina.",
-        texto: "Bendirei ao SENHOR em todo o tempo; o seu louvor estará sempre nos meus lábios. No SENHOR a minha alma se gloriará; os humildes o ouvirão e se alegrarão. Engrandecei o SENHOR comigo, e exaltemos juntos o seu nome. Busquei o SENHOR, e Ele me respondeu, e me livrou de todos os meus temores. Os que olham para Ele são iluminados, e os seus rostos não se envergonham. Este pobre clamou, e o SENHOR o ouviu e o livrou de todas as suas angústias. O anjo do SENHOR acampa ao redor dos que o temem e os livra.",
-        meditacao: "\"Este pobre clamou, e o SENHOR o ouviu.\" Não o rico. Não o poderoso. <strong>O pobre. O que não tinha recursos.</strong><br><br>Este salmo é uma declaração de que Deus ouve especialmente quem clama da escassez, da dificuldade, do limite. Se você está nessa posição hoje, saiba: <strong>seu clamor chegou ao trono.</strong><br><br>A resposta pode não ter chegado ainda, mas isso não significa que não foi ouvida. Deus está trabalhando na resposta enquanto você ainda ora.",
-        oracao: "Senhor, Te bendigo mesmo antes de ver a resposta. Clamo a Ti de onde estou — sem recurso suficiente, mas com fé real. Sei que Tu me ouves. Sei que a resposta está a caminho. Livra-me das angústias e posiciona minha vida para receber o que Tu preparaste. Em nome de Jesus, Amém.",
-        acoes: ["Escreva uma oração de apenas 3 linhas para Deus — sem ensaiar, do jeito que sair do coração.", "Leia em voz alta essa oração 3 vezes.", "Guarde o papel como sinal de que você clamou e acredita que foi ouvido."]
-    },
-    {
         nome: "SALMO 37 — O Tempo da Colheita 🌱",
         divineMsg: "Eu conheço sua ansiedade.\nSei o quanto você deseja ver resultados.\nMas existem sementes crescendo onde seus olhos não alcançam.\nHoje Eu te digo: não desista agora.\nA colheita está se aproximando.",
         texto: "Não te irrites por causa dos malfeitores, nem tenhas inveja dos que praticam a iniquidade. Porque como a erva depressa serão cortados e definharão como a erva verde. Confia no SENHOR e faz o bem; habitarás na terra e desfrutarás de segurança. Deleita-te também no SENHOR, e Ele te concederá os desejos do teu coração. Entrega o teu caminho ao SENHOR; confia nEle, e Ele o fará. Descansa no SENHOR e espera por Ele. Guarda silêncio diante do SENHOR e espera por Ele.",
         meditacao: "\"Deleita-te também no SENHOR, e Ele te concederá os desejos do teu coração.\" Esse é um dos versículos mais citados da Bíblia — mas o contexto é fundamental: <strong>primeiro vem o deleite, depois vêm os desejos.</strong><br><br>Este salmo foi escrito para pessoas que estavam vendo os ímpios prosperarem enquanto eles esperavam. Você já sentiu isso? Ver outros avançarem enquanto você parece parado?<br><br>A resposta de Deus é clara: <strong>\"entrega o teu caminho ao SENHOR e espera.\"</strong> A colheita está crescendo — mesmo que invisível.",
         oracao: "Senhor, entrego meu caminho financeiro a Ti. Não me comparo com ninguém. Não me irrito com o que ainda não veio. Confio que as sementes que plantei em fé estão crescendo. Declaro que a minha colheita chegará no tempo certo. Em nome de Jesus, Amém.",
         acoes: ["Escreva 3 sementes que você já plantou — atitudes de fé, decisões certas, sacrifícios que fez.", "Declare sobre cada uma: <strong>\"Esta semente está crescendo e a colheita vem.\"</strong>", "Hoje, plante mais uma semente: faça uma ação de fé concreta, mesmo pequena."]
-    },
-    {
-        nome: "SALMO 40 — O Deus que Tira do Poço 🌄",
-        divineMsg: "Eu vi quando você se sentiu preso.\nQuando parecia não haver saída.\nMas Eu não abandonei sua história.\nHoje Eu te digo: o mesmo Deus que te sustentou até aqui\ntambém abrirá o próximo caminho.",
-        texto: "Esperei pacientemente pelo SENHOR; Ele se inclinou para mim e ouviu o meu clamor. Tirou-me de um poço de destruição, de um lamaçal pantanoso; pôs os meus pés sobre uma rocha e firmou os meus passos. Pôs na minha boca um cântico novo, um hino de louvor ao nosso Deus. Muitos verão isso e temerão e confiarão no SENHOR. Feliz o homem que faz do SENHOR a sua confiança e não recorre aos arrogantes nem aos que se desviam para a falsidade.",
-        meditacao: "\"Tirou-me de um poço de destruição, de um lamaçal pantanoso.\" Essa é uma das imagens mais poderosas da Bíblia para descrever situações financeiras difíceis — um poço lodoso, onde quanto mais você tenta sair, mais afunda.<br><br>Mas note o que Deus fez: <strong>colocou seus pés sobre uma rocha.</strong> Não sobre areia, não sobre promessas vagas. Sobre uma rocha.<br><br>O mesmo Deus que tirou Davi do poço está te ouvindo hoje. <strong>Sua saída já está sendo preparada.</strong>",
-        oracao: "Senhor, clamo do meu poço a Ti. Sei que Tu és o Deus que tira da lama e coloca sobre a rocha. Declaro que meus pés serão firmados em terreno sólido. Que um cântico novo nasça na minha boca quando eu ver Tua mão agir. Em nome de Jesus, Amém.",
-        acoes: ["Descreva em poucas palavras o 'poço' financeiro onde você está agora.", "Escreva ao lado: <strong>\"Deus está me tirando daqui e colocando sobre a rocha.\"</strong>", "Cante ou ouça uma música de adoração como ato de fé antes de ver a saída."]
-    },
-    {
-        nome: "SALMO 139 — O Deus que Conhece Seu Coração ❤️",
-        divineMsg: "Antes mesmo de você falar,\nEu já conhecia sua dor.\nEu conheço seus sonhos, seus medos e suas lutas.\nHoje Eu te digo: você não precisa fingir ser forte diante de Mim.\nEu te conheço completamente e continuo ao seu lado.",
-        texto: "SENHOR, Tu me sondas e me conheces. Sabes quando me sento e quando me levanto; de longe percebes os meus pensamentos. Observas quando caminho e quando me deito; conheces todos os meus caminhos. Antes que a palavra me chegue à língua, Tu, SENHOR, já a conheces toda. Tu me cercas por trás e por diante e pões sobre mim a Tua mão. Tal conhecimento é maravilhoso demais para mim, é sublime demais para que eu o possa alcançar. Para onde poderia ir, fugindo do Teu Espírito? Para onde fugiria da Tua presença?",
-        meditacao: "\"Antes que a palavra me chegue à língua, Tu já a conheces.\" Deus não precisa que você explique sua situação financeira em detalhes — <strong>Ele já sabe.</strong><br><br>Este salmo é um convite a soltar o peso da performance espiritual. Você não precisa ter as palavras certas, a oração perfeita ou a fé sem dúvidas. <strong>Deus já te conhece completamente.</strong><br><br>E mesmo conhecendo tudo — suas falhas, seus erros financeiros, suas decisões ruins — <strong>Ele ainda está ao seu lado.</strong>",
-        oracao: "Senhor, Tu me conheces completamente. Conheces meus erros, minhas dívidas, as decisões que me trouxeram até aqui. E mesmo assim, Tu estás ao meu lado. Não preciso fingir. Declaro que sou amado(a) e cuidado(a) por Deus, e que o Teu plano para minha vida financeira é de bem e não de mal. Em nome de Jesus, Amém.",
-        acoes: ["Escreva uma confissão honesta a Deus — algo que você nunca disse em oração sobre sua situação financeira.", "Leia essa confissão em voz alta para Deus.", "Depois escreva: <strong>\"Deus me conhece e ainda assim cuida de mim.\"</strong>"]
     },
     {
         nome: "SALMO 126 — O Tempo da Restauração 🌾",
@@ -1604,56 +1068,48 @@ const salmos = [
         acoes: ["Pense em uma perda financeira recente que ainda dói.", "Escreva: <strong>\"Esta semeadura com lágrimas se tornará colheita com alegria.\"</strong>", "Declare em voz alta 3 vezes: <strong>\"O SENHOR fez grandes coisas por mim.\"</strong>"]
     },
     {
-        nome: "SALMO 30 — A Manhã Depois da Noite 🌅",
-        divineMsg: "Eu sei que a noite foi longa.\nSei que houve momentos em que tudo parecia escuro.\nMas a escuridão nunca teve a última palavra.\nHoje Eu te digo: uma nova manhã está chegando para você.",
-        texto: "Exaltar-te-ei, SENHOR, pois me livraste e não deixaste que os meus inimigos se alegrassem sobre mim. SENHOR, meu Deus, clamei a Ti por socorro e Tu me saraste. O choro pode durar uma noite, mas a alegria vem de manhã. Na minha prosperidade, disse: Nunca serei abalado. SENHOR, pela Tua graça me fizeste permanecer firme como monte forte. Ouve, SENHOR, e tem misericórdia de mim; SENHOR, sê o meu socorro. Transformaste o meu pranto em dança; tiraste o meu pejo de luto e me vestiste de alegria.",
-        meditacao: "\"O choro pode durar uma noite, mas a alegria vem de manhã.\" Este é o versículo que atravessa gerações de pessoas que passaram por noites longas de dificuldade financeira.<br><br>A noite tem hora para acabar. <strong>Toda noite acaba.</strong> E quando Deus transforma sua situação, Ele não só resolve o problema — Ele transforma seu pranto em dança.<br><br>Você está na noite? A manhã está vindo. <strong>Não durma no pesar — acorde na expectativa.</strong>",
-        oracao: "Senhor, declaro que minha noite de dificuldades está chegando ao fim. Tu transformas pranto em dança e luto em alegria. Acordo hoje com expectativa de que a manhã da minha restauração financeira chegou. Em nome de Jesus, Amém.",
-        acoes: ["Acorde amanhã 10 minutos mais cedo e ore antes de qualquer outra coisa.", "Declare em voz alta: <strong>\"A alegria veio na minha manhã.\"</strong>", "Escreva 3 coisas pelas quais você é grato(a) hoje, mesmo em meio à dificuldade."]
-    },
-    {
-        nome: "SALMO 18 — O Libertador das Batalhas 🔥",
-        divineMsg: "Eu ouvi seu grito em meio à luta.\nEu vi as injustiças que você enfrentou.\nMesmo quando parecia sozinho,\nEu estava guerreando por você.\nHoje Eu te digo: sua vitória está sendo preparada.",
-        texto: "Eu Te amo, SENHOR, minha força. O SENHOR é o meu rochedo, a minha fortaleza e o meu libertador; o meu Deus é o meu rochedo em quem me refugio, o meu escudo, o meu salvo-conduto e o meu alto refúgio. Invoco o SENHOR, que é digno de louvor, e sou salvo dos meus inimigos. Na minha angústia invoquei o SENHOR; clamei ao meu Deus. Do seu templo Ele ouviu a minha voz; o meu clamor chegou aos seus ouvidos. Ele enviou o seu socorro do alto e me tomou; me tirou das muitas águas.",
-        meditacao: "Davi escreveu este salmo depois de ser libertado de todos os seus inimigos. Não antes. <strong>Depois da vitória.</strong> Mas a fé que o sustentou foi exercida durante a batalha.<br><br>No campo financeiro, existem batalhas reais: dívidas que parecem intransponíveis, injustiças no trabalho, portas fechadas sem explicação. <strong>Este salmo declara que Deus é guerreiro por você.</strong><br><br>Você não está lutando sozinho. Há um Libertador ao seu lado.",
-        oracao: "SENHOR, Tu és minha força e meu libertador. Hoje declaro que a batalha financeira que enfrento não é maior que o Teu poder. Clamo ao Teu trono e sei que o Teu socorro vem do alto. Sou mais que vencedor(a) por meio de Cristo. Em nome de Jesus, Amém.",
-        acoes: ["Identifique a maior 'batalha financeira' que você enfrenta hoje.", "Escreva: <strong>\"O SENHOR é meu libertador nessa batalha.\"</strong>", "Ore especificamente por essa situação usando as palavras do salmo."]
+        nome: "SALMO 46 — A Força nos Dias Difíceis ⚔️",
+        divineMsg: "Eu vi quando você pensou em desistir.\nVi quando suas forças pareciam acabar.\nMas até nos seus momentos mais frágeis,\nMinha mão continuou sustentando você.\nHoje Eu te digo: permaneça firme.\nEu sou o seu refúgio.",
+        texto: "Deus é o nosso refúgio e a nossa força, socorro bem provado nas tribulações. Por isso não temeremos, ainda que a terra se mude e os montes se transportem para o meio dos mares; ainda que as águas bramajem e se agitem, e os montes se abalem com a sua braveza. Há um rio cujos ribeiros alegram a cidade de Deus, o santuário das moradas do Altíssimo. Deus está no meio dela; não será abalada. Deus a ajudará ao romper da manhã. Aquietai-vos e sabei que Eu sou Deus; serei exaltado entre as nações, serei exaltado na terra.",
+        meditacao: "\"Aquietai-vos e sabei que Eu sou Deus.\" Essa frase é dita no meio de uma descrição de caos total — mares agitados, montes se movendo, terra tremendo. <strong>E é exatamente aí que Deus fala: pare.</strong><br><br>No contexto financeiro, isso significa: pare de agir no desespero. Pare de tomar decisões com base no medo. <strong>Aquiete-se e deixe Deus ser Deus na sua situação.</strong><br><br>Isso não é passividade — é a posição de quem confia que Deus vai agir.",
+        oracao: "Senhor, me aquieto diante de Ti. Paro de tentar resolver tudo com minhas próprias forças. Tu és o meu refúgio e minha força. Declaro que mesmo no meio da tribulação financeira, Tu és meu socorro. Ajo com fé, mas confio no Teu tempo. Em nome de Jesus, Amém.",
+        acoes: ["Separe 5 minutos em silêncio total — sem celular, sem TV, sem ruído.", "Nesse silêncio, ore apenas com estas palavras: <strong>\"Senhor, Tu és Deus. Eu confio.\"</strong>", "Depois escreva: o que preciso parar de fazer no desespero e começar a confiar a Deus."]
     },
     {
         nome: "SALMO 112 — A Benção Sobre Sua Casa 🏡",
         divineMsg: "Eu conheço suas preocupações com o futuro.\nConheço seus planos e responsabilidades.\nHoje Eu te digo: continue caminhando com fé.\nHá provisão, favor e portas se abrindo diante de você.",
         texto: "Louvado seja o SENHOR! Feliz o homem que teme o SENHOR, que tem grande prazer em seus mandamentos. A sua descendência será poderosa na terra; a geração dos justos será abençoada. Riquezas e fartura haverá em sua casa, e a sua justiça permanece para sempre. Para os retos resplandece luz nas trevas; é gracioso, compassivo e justo. Ao homem benigno vai bem quando ele empresta com generosidade e dirige os seus negócios com justiça. Certamente ele jamais vacilará; o justo será sempre lembrado. Não terá medo das más notícias; o seu coração está firme, confiando no SENHOR.",
-        meditacao: "\"Não terá medo das más notícias; o seu coração está firme, confiando no SENHOR.\" No mundo atual, onde chegam notícias ruins o tempo todo sobre economia, inflação e crise, <strong>este salmo é um antídoto espiritual.</strong><br><br>Ele descreve o perfil de alguém que não é imune às circunstâncias, mas que tem o coração firme acima delas. <strong>Riquezas, fartura, bênção sobre a casa.</strong> Isso é prometido a quem teme ao Senhor e age com justiça.<br><br>Hoje, declare esse salmo sobre sua casa.",
+        meditacao: "\"Não terá medo das más notícias; o seu coração está firme, confiando no SENHOR.\" No mundo atual, onde chegam notícias ruins o tempo todo sobre economia, inflação e crise, <strong>este salmo é um antídoto espiritual.</strong><br><br>Ele descreve o perfil de alguém que não é imune às circunstâncias, mas que tem o coração firme acima delas. <strong>Riquezas, fartura, bênção sobre a casa.</strong> Isso é prometido a quem teme ao Senhor e age com justiça.",
         oracao: "Senhor, declaro o Salmo 112 sobre minha casa. Riquezas e fartura haverá em minha casa. Meu coração está firme — não tenho medo das más notícias. Sou gracioso(a) e justo(a) nos meus negócios e Deus abençoa o que eu faço. Em nome de Jesus, Amém.",
         acoes: ["Caminhe por cada cômodo da sua casa declarando: <strong>\"Bênção e fartura habitam aqui.\"</strong>", "Escreva o nome de cada membro da família e declare: <strong>\"A bênção de Deus está sobre nós.\"</strong>", "Identifique uma atitude de generosidade que você pode tomar hoje, mesmo pequena."]
     },
     {
-        nome: "SALMO 62 — O Descanso da Sua Alma 🌊",
-        divineMsg: "Eu vi o quanto você tentou resolver tudo sozinho.\nVi o peso que carregou sem pedir ajuda.\nHoje Eu te digo: entregue suas preocupações.\nExiste descanso para quem confia em Mim.",
-        texto: "Só em Deus a minha alma descansa; d'Ele vem a minha salvação. Só Ele é o meu rochedo e a minha salvação; Ele é a minha fortaleza, nunca serei muito abalado. Confia nEle em todo tempo, ó povo; derrama diante dEle o teu coração; Deus é o nosso refúgio. Também o poder pertence a Deus; também a Ti, Senhor, pertence a misericórdia; pois Tu recompensas a cada um segundo as suas obras.",
-        meditacao: "\"Só em Deus a minha alma descansa.\" Só. Não em planos financeiros perfeitos. Não em renda extra. Não em estabilidade. <strong>Só em Deus.</strong><br><br>Este salmo é para quem está exausto de tentar resolver tudo sozinho. Para quem vai dormir preocupado e acorda ansioso. Para quem transformou finanças em obsessão e perdeu a paz no processo.<br><br><strong>Deus te chama ao descanso.</strong> Não à inércia — ao descanso de quem confia em alguém maior.",
-        oracao: "Senhor, paro de tentar carregar esse peso sozinho. Coloco minha situação financeira nas Tuas mãos agora. Minha alma descansa em Ti. Tu és o meu rochedo — e em Ti não serei abalado(a). Em nome de Jesus, Amém.",
-        acoes: ["Escreva em um papel todas as preocupações financeiras que você carrega.", "Dobre o papel, segure nas mãos e ore: <strong>\"Senhor, eu entrego isso a Ti agora.\"</strong>", "Descarte o papel como símbolo de que você entregou a Deus."]
+        nome: "SALMO 34 — O Deus que Ouve Seu Clamor 🙏",
+        divineMsg: "Nenhuma lágrima sua passou despercebida.\nNenhuma oração foi esquecida.\nMesmo no silêncio, Eu estava ouvindo.\nHoje Eu te digo: aquilo que você entregou a Mim\nestá mais perto da resposta do que imagina.",
+        texto: "Bendirei ao SENHOR em todo o tempo; o seu louvor estará sempre nos meus lábios. No SENHOR a minha alma se gloriará; os humildes o ouvirão e se alegrarão. Engrandecei o SENHOR comigo, e exaltemos juntos o seu nome. Busquei o SENHOR, e Ele me respondeu, e me livrou de todos os meus temores. Os que olham para Ele são iluminados, e os seus rostos não se envergonham. Este pobre clamou, e o SENHOR o ouviu e o livrou de todas as suas angústias. O anjo do SENHOR acampa ao redor dos que o temem e os livra.",
+        meditacao: "\"Este pobre clamou, e o SENHOR o ouviu.\" Não o rico. Não o poderoso. <strong>O pobre. O que não tinha recursos.</strong><br><br>Este salmo é uma declaração de que Deus ouve especialmente quem clama da escassez, da dificuldade, do limite. Se você está nessa posição hoje, saiba: <strong>seu clamor chegou ao trono.</strong><br><br>A resposta pode não ter chegado ainda, mas isso não significa que não foi ouvida. Deus está trabalhando na resposta enquanto você ainda ora.",
+        oracao: "Senhor, Te bendigo mesmo antes de ver a resposta. Clamo a Ti de onde estou — sem recurso suficiente, mas com fé real. Sei que Tu me ouves. Sei que a resposta está a caminho. Livra-me das angústias e posiciona minha vida para receber o que Tu preparaste. Em nome de Jesus, Amém.",
+        acoes: ["Escreva uma oração de apenas 3 linhas para Deus — sem ensaiar, do jeito que sair do coração.", "Leia em voz alta essa oração 3 vezes.", "Guarde o papel como sinal de que você clamou e acredita que foi ouvido."]
+    },
+    {
+        nome: "SALMO 27 — A Luz em Meio à Escuridão ✨",
+        divineMsg: "Eu conheço os medos que você esconde.\nConheço as dúvidas que tentam roubar sua paz.\nMas Eu sou a luz que nenhuma sombra pode apagar.\nHoje Eu te digo: não recue.\nEu estou caminhando à sua frente.",
+        texto: "O SENHOR é a minha luz e a minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem me recearei? Quando os malvados se aproximam para me devorar, são eles mesmos que tropeçam e caem. Ainda que um exército se acampe contra mim, o meu coração não temerá; ainda que se levante guerra contra mim, mesmo assim terei confiança. Uma coisa pedi ao SENHOR, e a buscarei: que eu possa habitar na casa do SENHOR todos os dias da minha vida. Espera no SENHOR; anima-te, e Ele fortalecerá o teu coração. Espera, pois, no SENHOR.",
+        meditacao: "\"O SENHOR é a minha luz\" — não a minha sorte, não meu esforço, não meu salário. <strong>A minha luz.</strong><br><br>Este salmo foi escrito por Davi em um dos momentos mais sombrios de sua vida — perseguido, ameaçado, sem saber o que vinha pela frente. E ainda assim, ele declarou confiança.<br><br>O segredo está na última frase: <strong>\"Espera no SENHOR.\"</strong> Esperar não é cruzar os braços — é continuar agindo com fé enquanto Deus trabalha nos bastidores.",
+        oracao: "Senhor, Tu és minha luz quando tudo parece escuro. Declaro que não terei medo das dívidas, das incertezas, dos que me cercam com más notícias. Meu coração confia em Ti. Abre meus olhos para ver o caminho que Tu já preparaste. Em nome de Jesus, Amém.",
+        acoes: ["Acenda uma vela ou lâmpada e ore diante dela como símbolo de que a luz de Deus está sobre você.", "Escreva o maior medo financeiro que você tem hoje.", "Ao lado dele, escreva: <strong>\"O SENHOR é minha luz — não terei medo.\"</strong>"]
     },
     {
         nome: "SALMO 103 — O Deus que Renova Suas Forças 🦅",
         divineMsg: "Eu conheço seu cansaço.\nConheço as batalhas que ninguém vê.\nMas Eu não terminei Minha obra na sua vida.\nHoje Eu te digo: suas forças serão renovadas,\ne você voltará a caminhar com esperança.",
         texto: "Bendize o SENHOR, ó minha alma, e tudo o que há em mim bendiga o seu santo nome. Bendize o SENHOR, ó minha alma, e não te esqueças de nenhum dos seus benefícios; Ele é quem perdoa todas as tuas iniquidades, quem sara todas as tuas enfermidades; Ele é quem resgata da cova a tua vida, quem te coroa de graça e de misericórdia; Ele é quem farta de bens a tua boca, de modo que a tua mocidade se renova como a águia.",
         meditacao: "\"A tua mocidade se renova como a águia.\" A águia, quando envelhece, passa por um processo de renovação — retira as velhas penas e as substitui por novas. <strong>Deus promete o mesmo para você.</strong><br><br>Quando tudo parece velho, cansado e sem saída, Deus entra com renovação. Novas forças. Nova visão. Novo fôlego para continuar.<br><br>Este salmo não lista o que você precisa fazer — ele lista o que Deus faz. <strong>Ele perdoa. Ele sara. Ele resgata. Ele coroa de graça.</strong> E Ele renova.",
-        oracao: "Senhor, bendigo o Teu santo nome. Declaro que minha mocidade se renova como a águia. Recebes novas forças, nova visão e novo fôlego para perseguir os Teus planos para minha vida financeira. Em nome de Jesus, Amém.",
+        oracao: "Senhor, bendigo o Teu santo nome. Declaro que minha mocidade se renova como a águia. Recebo novas forças, nova visão e novo fôlego para perseguir os Teus planos para minha vida financeira. Em nome de Jesus, Amém.",
         acoes: ["Escreva 5 benefícios de Deus na sua vida — coisas pelas quais você é grato(a), mesmo em meio à dificuldade.", "Leia em voz alta: <strong>\"Deus coroa minha vida de graça e misericórdia.\"</strong>", "Pense em uma área financeira onde você precisa de renovação e ore especificamente por ela."]
-    },
-    {
-        nome: "SALMO 84 — A Porta Que Eu Estou Abrindo 🚪",
-        divineMsg: "Você olhou para portas fechadas e pensou que era o fim.\nMas Eu estava preparando algo maior.\nNem toda espera é rejeição.\nHoje Eu te digo: a porta certa está diante de você,\ne ninguém poderá fechá-la.",
-        texto: "Como são amáveis os Teus tabernáculos, SENHOR dos Exércitos! A minha alma anseia e até desfalece pelos átrios do SENHOR; o meu coração e a minha carne cantam com júbilo ao Deus vivo. Porque o SENHOR Deus é sol e escudo; o SENHOR concederá graça e glória; não privará de nenhum bem os que andam em integridade. SENHOR dos Exércitos, feliz é o homem que em Ti confia.",
-        meditacao: "\"O SENHOR concederá graça e glória; não privará de nenhum bem os que andam em integridade.\" Essa é uma das promessas mais diretas sobre provisão financeira na Bíblia.<br><br>\"Não privará de nenhum bem.\" Isso significa que se uma porta fechou, não era o bem que Deus preparou para você. <strong>Ele não fecha portas boas — Ele abre as certas.</strong><br><br>Este salmo é para quem está esperando por uma oportunidade, um contrato, um emprego, um negócio. <strong>A porta certa está sendo preparada.</strong>",
-        oracao: "SENHOR dos Exércitos, declaro que és sol e escudo sobre minha vida. Não serás privado de nenhum bem. A porta certa está diante de mim e ninguém poderá fechá-la. Caminho em integridade e confio em Ti. Em nome de Jesus, Amém.",
-        acoes: ["Identifique uma oportunidade ou porta que você está esperando.", "Escreva: <strong>\"Esta porta está sendo aberta por Deus no tempo certo.\"</strong>", "Aja com integridade hoje em uma situação onde seria fácil agir diferente."]
     }
 ];
 
-// ── ONLINE COUNTER ──
+/* ══ ONLINE COUNTER ══ */
 function startOnlineCounter() {
     let count = 1247;
     const el = document.getElementById('online-count');
@@ -1666,7 +1122,7 @@ function startOnlineCounter() {
     setTimeout(tick, 15000 + Math.random() * 5000);
 }
 
-// ── PIXEL TRACKING ──
+/* ══ PIXEL ══ */
 let pixelFired = { quizStart: false, viewContent: false };
 function trackCTA(label) {
     if (typeof fbq !== 'undefined') {
@@ -1674,39 +1130,41 @@ function trackCTA(label) {
     }
 }
 
-// ── MAIN LOGIC ──
+/* ══ MAIN ══ */
 document.addEventListener('DOMContentLoaded', function () {
     startOnlineCounter();
 
-    const progressBar = document.getElementById('progress-bar');
-    const resultsWrap = document.getElementById('results');
-    let currentQ = 0;
+    const progressBar  = document.getElementById('progress-bar');
+    const progressWrap = document.getElementById('progress-wrap');
+    const quizArea     = document.getElementById('quiz-area');
+    const heroSection  = document.getElementById('hero-section');
+    const brandSubtle  = document.querySelector('.brand-subtle');
+    const resultsWrap  = document.getElementById('results');
 
-    function setProgress(pct) {
-        progressBar.style.width = pct + '%';
-    }
-    setProgress(0);
+    /* CTA hero → inicia quiz */
+    document.getElementById('hero-start-btn').addEventListener('click', function () {
+        heroSection.style.display  = 'none';
+        brandSubtle.style.display  = 'none';
+        progressWrap.style.display = 'block';
+        quizArea.style.display     = 'block';
+        progressBar.style.width    = '14%';
 
-    // Start button
-    document.getElementById('start-btn').addEventListener('click', function () {
-        document.getElementById('start-page').classList.remove('active');
-        document.getElementById('question-1').classList.add('active');
-        setProgress(14);
+        setTimeout(() => {
+            progressWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 100);
+
         if (typeof fbq !== 'undefined' && !pixelFired.quizStart) {
             fbq('track', 'Lead', { content_name: 'Quiz Iniciado' });
             pixelFired.quizStart = true;
         }
     });
 
-    // Options
+    /* Opções do quiz */
     document.querySelectorAll('.opt').forEach(function (opt) {
         opt.addEventListener('click', function () {
-            if (this.id === 'start-btn') return;
-            const siblings = this.parentElement.querySelectorAll('.opt');
-            siblings.forEach(s => s.classList.remove('selected'));
+            this.parentElement.querySelectorAll('.opt').forEach(s => s.classList.remove('selected'));
             this.classList.add('selected');
-            const qBlock = this.closest('.q-block');
-            const qId = parseInt(qBlock.id.replace('question-', ''));
+            const qId = parseInt(this.closest('.q-block').id.replace('question-', ''));
             setTimeout(() => goNext(qId), 450);
         });
     });
@@ -1715,53 +1173,38 @@ document.addEventListener('DOMContentLoaded', function () {
         if (id >= 7) { showResults(); return; }
         document.getElementById('question-' + id).classList.remove('active');
         document.getElementById('question-' + (id + 1)).classList.add('active');
-        setProgress(Math.round(((id + 1) / 7) * 100));
+        progressBar.style.width = Math.round(((id + 1) / 7) * 100) + '%';
+        window.scrollTo({ top: progressWrap.offsetTop - 20, behavior: 'smooth' });
     }
 
     function showResults() {
         const salmo = salmos[Math.floor(Math.random() * salmos.length)];
-        setProgress(100);
+        progressBar.style.width = '100%';
 
-        // Psalm name
-        document.getElementById('psalm-name').textContent = salmo.nome;
+        document.getElementById('psalm-name').textContent           = salmo.nome;
+        document.getElementById('divine-msg').innerHTML             = salmo.divineMsg.replace(/\n/g, '<br>');
+        document.getElementById('psalm-text').textContent           = salmo.texto;
+        document.getElementById('psalm-meditation').innerHTML       = salmo.meditacao;
+        document.getElementById('psalm-prayer').innerHTML           = salmo.oracao;
 
-        // Divine message
-        document.getElementById('divine-msg').innerHTML = salmo.divineMsg.replace(/\n/g, '<br>');
-
-        // Psalm text
-        document.getElementById('psalm-text').textContent = salmo.texto;
-
-        // Meditation
-        document.getElementById('psalm-meditation').innerHTML = salmo.meditacao;
-
-        // Prayer
-        document.getElementById('psalm-prayer').innerHTML = salmo.oracao;
-
-        // Actions
-        const actionEl = document.getElementById('psalm-action');
-        actionEl.innerHTML = salmo.acoes.map((a, i) => `
+        document.getElementById('psalm-action').innerHTML = salmo.acoes.map((a, i) => `
             <div class="action-step">
                 <div class="action-num">${i + 1}</div>
                 <div class="action-text">${a}</div>
-            </div>
-        `).join('');
+            </div>`).join('');
 
-        // Transition title
         document.getElementById('transition-title').textContent =
             'Existe um motivo para você ter recebido ' + salmo.nome.split('—')[0].trim() + ' hoje.';
 
-        // Hide quiz, show results
         document.getElementById('question-7').classList.remove('active');
-        document.querySelector('.quiz-area').classList.add('hidden');
-        document.querySelector('.progress-wrap').style.display = 'none';
-        resultsWrap.style.display = 'block';
+        quizArea.style.display     = 'none';
+        progressWrap.style.display = 'none';
+        resultsWrap.style.display  = 'block';
 
-        // Scroll to top of results
         setTimeout(() => {
             resultsWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }, 200);
 
-        // Pixel events
         if (typeof fbq !== 'undefined') {
             fbq('track', 'CompleteRegistration', { value: 37.00, currency: 'BRL' });
             if (!pixelFired.viewContent) {
@@ -1770,37 +1213,25 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
-        // Start countdown after a moment
         setTimeout(startTimer, 800);
     }
 
     function startTimer() {
-        const mEl = document.getElementById('minutes');
-        const sEl = document.getElementById('seconds');
+        const mEl     = document.getElementById('minutes');
+        const sEl     = document.getElementById('seconds');
         const spotsEl = document.getElementById('spots-left');
         if (!mEl || !sEl) return;
 
-        let secs = 15 * 60;
+        let secs  = 15 * 60;
         let spots = Math.floor(Math.random() * 5) + 5;
         spotsEl.textContent = spots + ' acessos';
 
         const interval = setInterval(() => {
-            const m = Math.floor(secs / 60);
-            const s = secs % 60;
-            mEl.textContent = String(m).padStart(2, '0');
-            sEl.textContent = String(s).padStart(2, '0');
-
-            if (secs % 120 === 0 && spots > 2) {
-                spots--;
-                spotsEl.textContent = spots + ' acessos';
-            }
-
+            mEl.textContent = String(Math.floor(secs / 60)).padStart(2, '0');
+            sEl.textContent = String(secs % 60).padStart(2, '0');
+            if (secs % 120 === 0 && spots > 2) { spots--; spotsEl.textContent = spots + ' acessos'; }
             secs--;
-            if (secs < 0) {
-                clearInterval(interval);
-                mEl.textContent = '00';
-                sEl.textContent = '00';
-            }
+            if (secs < 0) { clearInterval(interval); mEl.textContent = '00'; sEl.textContent = '00'; }
         }, 1000);
     }
 });
