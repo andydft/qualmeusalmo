@@ -88,16 +88,12 @@
             position:relative; z-index:1; padding-bottom:90px;
         }
 
-        /* ══════════════════════════════════════════
-           PRIMEIRA DOBRA — CRO MÁXIMA TRÁFEGO FRIO
-        ══════════════════════════════════════════ */
+        /* ── HERO ── */
         .hero {
             padding:44px 24px 40px;
             text-align:center;
             border-bottom:1px solid rgba(201,162,39,.18);
         }
-
-        /* Badge: sinal de localização — confirma a promessa do anúncio */
         .hero-badge {
             display:inline-flex; align-items:center; gap:8px;
             background:rgba(201,162,39,.12);
@@ -113,8 +109,6 @@
             border-radius:50%; box-shadow:0 0 6px var(--ouro-claro);
             flex-shrink:0; animation:pulseDot 1.8s infinite;
         }
-
-        /* Headline: espelho da promessa — clareza antes de emoção */
         .hero-headline {
             font-family:'Playfair Display', serif;
             font-size:clamp(1.7rem, 5.8vw, 3rem);
@@ -127,16 +121,12 @@
             background:linear-gradient(to right,var(--ouro-claro),var(--ouro),var(--ouro-claro));
             -webkit-background-clip:text; background-clip:text; color:transparent;
         }
-
-        /* Subheadline: resolve 4 objeções silenciosas em uma frase */
         .hero-sub {
             font-size:clamp(1rem, 2.6vw, 1.18rem);
             color:rgba(255,255,255,.82); line-height:1.8;
             max-width:540px; margin:0 auto 30px;
         }
         .hero-sub strong { color:var(--ouro-claro); font-weight:800; }
-
-        /* Bullets: negação + afirmação — convertem ceticismo em curiosidade */
         .hero-bullets {
             display:flex; flex-direction:column; gap:6px;
             max-width:480px; margin:0 auto 30px; text-align:left;
@@ -152,7 +142,6 @@
         .bullet-pos { color:rgba(255,255,255,.92); font-weight:600; }
         .bicon { font-size:1rem; flex-shrink:0; margin-top:1px; }
 
-        /* CTA */
         .hero-cta-wrap { max-width:500px; margin:0 auto; }
         .hero-cta {
             display:block; width:100%;
@@ -183,16 +172,12 @@
             0%,100%{ transform:scale(1);    box-shadow:0 8px 32px rgba(201,162,39,.6); }
             50%    { transform:scale(1.015); box-shadow:0 12px 40px rgba(201,162,39,.85); }
         }
-
-        /* Micro-copy: remove fricção de tempo, custo, espera */
         .hero-microcopy {
             display:flex; justify-content:center;
             gap:16px; flex-wrap:wrap; margin-top:13px;
             font-size:.78rem; color:var(--cinza-esc); font-weight:600;
         }
         .hero-microcopy span { display:flex; align-items:center; gap:5px; }
-
-        /* Prova social: abaixo do CTA, não acima */
         .hero-social {
             display:flex; align-items:center; justify-content:center;
             gap:10px; margin-top:22px;
@@ -208,8 +193,6 @@
             font-size:.65rem; font-weight:800; color:var(--branco);
         }
         .hero-avatar:first-child { margin-left:0; }
-
-        /* Marca discreta — fora da competição visual */
         .brand-subtle {
             text-align:center; padding:10px 24px 0;
             font-family:'Playfair Display',serif;
@@ -246,7 +229,6 @@
             from{ opacity:0; transform:translateY(24px); }
             to  { opacity:1; transform:translateY(0); }
         }
-
         .quiz-promise-bar {
             background:rgba(201,162,39,.1);
             border:1px solid rgba(201,162,39,.25);
@@ -294,7 +276,6 @@
 
         /* ── RESULTS ── */
         .result-wrap { display:none; padding:0 20px 28px; animation:fadeUp .8s ease; }
-
         .revelation-badge { text-align:center; margin-bottom:16px; }
         .revelation-badge span {
             display:inline-block;
@@ -608,32 +589,26 @@
 
 <div class="container">
 
-    <!-- ══════════════════════════════════════════
-         PRIMEIRA DOBRA — CRO MÁXIMA TRÁFEGO FRIO
-    ══════════════════════════════════════════ -->
+    <!-- PRIMEIRA DOBRA -->
     <section class="hero" id="hero-section">
 
-        <!-- Badge: amplia além do financeiro — inclui paz, clareza, direção -->
         <div class="hero-badge">
             <div class="hero-badge-dot"></div>
             📖 Revelação Personalizada · Direção, Clareza e Fortalecimento
         </div>
 
-        <!-- Headline: conecta com a dor e o momento real da pessoa -->
         <h1 class="hero-headline">
             Descubra qual Salmo Deus reservou<br>
             para este momento da<br>
             <em>sua vida financeira</em>
         </h1>
 
-        <!-- Subheadline: vai além do dinheiro — dor real da pessoa -->
         <p class="hero-sub">
             Responda 7 perguntas sobre o seu momento espiritual e financeiro
             e descubra qual Salmo pode trazer <strong>direção, fortalecimento e clareza</strong>
             para esta fase da sua vida.
         </p>
 
-        <!-- Bullets: 100% positivos — sem negação, sem leitura do problema antes da solução -->
         <div class="hero-bullets">
             <div class="bullet-item bullet-pos">
                 <span class="bicon">✅</span>
@@ -653,18 +628,15 @@
             </div>
         </div>
 
-        <!-- CTA: micro-compromisso + verbo do anúncio + possessivo -->
         <div class="hero-cta-wrap">
             <button class="hero-cta" id="hero-start-btn">
                 ✨ Descobrir meu Salmo agora (30 segundos)
             </button>
-            <!-- Micro-copy: remove fricção de tempo, custo e espera -->
             <div class="hero-microcopy">
                 <span><i class="fas fa-bolt"></i> Apenas 7 perguntas</span>
                 <span><i class="fas fa-gift"></i> Gratuito</span>
                 <span><i class="fas fa-bolt"></i> Resultado imediato</span>
             </div>
-            <!-- Prova social: abaixo do CTA, não acima -->
             <div class="hero-social">
                 <div class="hero-social-avatars">
                     <div class="hero-avatar">AP</div>
@@ -679,20 +651,16 @@
 
     </section>
 
-    <!-- Marca: presente, fora da competição visual -->
     <div class="brand-subtle">Virada Milionária</div>
 
-    <!-- PROGRESS BAR (oculta até o quiz iniciar) -->
+    <!-- PROGRESS BAR -->
     <div class="progress-wrap" id="progress-wrap" style="display:none;">
         <div class="progress-bar" id="progress-bar"></div>
     </div>
 
-    <!-- ══════════════════════════════════
-         QUIZ (oculto até o clique no CTA)
-    ══════════════════════════════════ -->
+    <!-- QUIZ -->
     <div class="quiz-area" id="quiz-area" style="display:none;">
 
-        <!-- PERGUNTA 1 -->
         <div class="q-block active" id="question-1">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -709,7 +677,6 @@
             </div>
         </div>
 
-        <!-- PERGUNTA 2 -->
         <div class="q-block" id="question-2">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -727,7 +694,6 @@
             </div>
         </div>
 
-        <!-- PERGUNTA 3 -->
         <div class="q-block" id="question-3">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -744,7 +710,6 @@
             </div>
         </div>
 
-        <!-- PERGUNTA 4 -->
         <div class="q-block" id="question-4">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -761,7 +726,6 @@
             </div>
         </div>
 
-        <!-- PERGUNTA 5 -->
         <div class="q-block" id="question-5">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -779,7 +743,6 @@
             </div>
         </div>
 
-        <!-- PERGUNTA 6 -->
         <div class="q-block" id="question-6">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -796,7 +759,6 @@
             </div>
         </div>
 
-        <!-- PERGUNTA 7 -->
         <div class="q-block" id="question-7">
             <div class="quiz-promise-bar">
                 <span>📖</span>
@@ -815,9 +777,7 @@
 
     </div><!-- /quiz-area -->
 
-    <!-- ══════════════════════════════════════
-         RESULTADO
-    ══════════════════════════════════════ -->
+    <!-- RESULTADO -->
     <div class="result-wrap" id="results">
 
         <div class="revelation-badge"><span>🎯 Seu Salmo foi Revelado</span></div>
@@ -930,7 +890,7 @@
         <div class="price-box">
             <div class="price-label">Valor Total do Kit Completo</div>
             <div class="price-old">R$ 197</div>
-            <div class="price-today-label">🎁 Seu Acesso Hoje — Por Obediência, Não Por Mérito:</div>
+            <div class="price-today-label">🎁 Seu acesso hoje:</div>
             <div class="price-new">R$ 37</div>
             <div class="price-economy">💰 Você economiza R$ 160 — 81% OFF</div>
             <button class="cta-btn" onclick="trackCTA('CTA Preço'); window.location.href='https://pay.hotmart.com/D103228823D?checkoutMode=10'">
@@ -941,7 +901,7 @@
                 <span><i class="fas fa-bolt"></i> Acesso imediato</span>
                 <span><i class="fas fa-envelope"></i> Receba por e-mail em até 5min</span>
             </div>
-            <div class="price-installment">ou 12x de R$ 3,65 no cartão</div>
+            <div class="price-installment">ou até 5x de R$ 8,19 no cartão</div>
         </div>
 
         <div class="section-divider">
@@ -967,9 +927,9 @@
         <div class="urgency-box">
             <div class="urgency-title">⚠️ Esse Acesso Não Fica Disponível Para Sempre</div>
             <div class="timer-row">
-                <div class="timer-unit"><div class="timer-num" id="minutes">14</div><div class="timer-lbl">Minutos</div></div>
+                <div class="timer-unit"><div class="timer-num" id="minutes">15</div><div class="timer-lbl">Minutos</div></div>
                 <div class="timer-sep">:</div>
-                <div class="timer-unit"><div class="timer-num" id="seconds">59</div><div class="timer-lbl">Segundos</div></div>
+                <div class="timer-unit"><div class="timer-num" id="seconds">00</div><div class="timer-lbl">Segundos</div></div>
             </div>
             <div class="urgency-list">
                 Depois disso:<br>
@@ -999,7 +959,7 @@
                 <li>✓ porque quem obedece vive testemunhos</li>
             </ul>
             <div class="final-cta-highlight">
-                <p>R$ 37 não muda nossa vida.<br>Mas pode ser <strong>a decisão que muda a sua.</strong></p>
+                <p>R$ 37 não muda a sua vida.<br>Mas pode ser <strong>a decisão que muda a sua.</strong></p>
             </div>
             <button class="cta-btn" onclick="trackCTA('CTA Final'); window.location.href='https://pay.hotmart.com/D103228823D?checkoutMode=10'" style="font-size:clamp(1rem,2.8vw,1.3rem);padding:22px 24px;">
                 🙏 Quero receber os 7 Salmos da Abundância
@@ -1019,7 +979,7 @@
         <div style="display:flex;align-items:center;justify-content:center;gap:8px;color:var(--ouro);font-weight:600;font-size:.85rem;margin-bottom:12px;">
             <i class="fas fa-lock"></i> Seus dados estão 100% seguros
         </div>
-        <div class="footer-copy">© 2025 Virada Milionária — Todos os direitos reservados</div>
+        <div class="footer-copy">© 2026 Virada Milionária — Todos os direitos reservados</div>
     </footer>
 
 </div><!-- /container -->
@@ -1109,17 +1069,56 @@ const salmos = [
     }
 ];
 
-/* ══ ONLINE COUNTER ══ */
+/* ══ STORAGE SEGURO (por visitante) ══ */
+const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, String(v)); } catch (e) {} }
+};
+
+/* ══ CRONÔMETRO: 15 min por visitante, contando da 1ª entrada ══ */
+const OFFER_MS = 15 * 60 * 1000;
+let offerStart = parseInt(store.get('vm_offer_start'), 10);
+if (!offerStart || isNaN(offerStart)) {
+    offerStart = Date.now();
+    store.set('vm_offer_start', offerStart);
+}
+
+/* ══ CONTADOR DE PESSOAS: só aumenta (persiste entre recargas) ══ */
 function startOnlineCounter() {
-    let count = 1247;
     const el = document.getElementById('online-count');
-    el.textContent = count.toLocaleString('pt-BR');
+    let count = Math.max(1247, parseInt(store.get('vm_online_count'), 10) || 0);
+    const render = () => { el.textContent = count.toLocaleString('pt-BR'); store.set('vm_online_count', count); };
+    render();
     function tick() {
         count += Math.floor(Math.random() * 3) + 1;
-        el.textContent = count.toLocaleString('pt-BR');
+        render();
         setTimeout(tick, 12000 + Math.random() * 13000);
     }
     setTimeout(tick, 15000 + Math.random() * 5000);
+}
+
+/* ══ RESULTADO DO QUIZ POR PONTUAÇÃO ══
+   Chave = número do salmo. q2 pesa mais e desempata. */
+const PESOS = {
+    q1: { A: { 34: 2, 121: 1 }, B: { 126: 2, 23: 1 }, C: { 46: 2, 27: 1 }, D: { 112: 2, 37: 1 } },
+    q2: { A: { 37: 3, 23: 1 },  B: { 23: 3, 121: 1 }, C: { 27: 3, 121: 1 }, D: { 91: 3, 46: 1 }, E: { 103: 3, 46: 1 } },
+    q3: { A: { 112: 1, 37: 1 }, B: { 103: 1, 27: 1 }, C: { 46: 2, 121: 1 }, D: { 34: 2, 103: 1 } },
+    q5: { A: { 91: 2, 27: 1 },  B: { 27: 2, 91: 1 },  C: { 37: 2, 112: 1 }, D: { 112: 2, 37: 1 }, E: { 126: 1, 103: 1, 34: 1 } }
+};
+const PRINCIPAL_Q2 = { A: 37, B: 23, C: 27, D: 91, E: 103 };
+
+function calcularSalmo(respostas) {
+    const pontos = {};
+    Object.keys(PESOS).forEach(q => {
+        const tabela = PESOS[q][respostas[q]];
+        if (!tabela) return;
+        Object.keys(tabela).forEach(n => { pontos[n] = (pontos[n] || 0) + tabela[n]; });
+    });
+    const max = Math.max(0, ...Object.values(pontos));
+    const empatados = Object.keys(pontos).filter(n => pontos[n] === max).map(Number);
+    const preferido = PRINCIPAL_Q2[respostas.q2];
+    const numero = empatados.includes(preferido) ? preferido : (empatados[0] || 23);
+    return salmos.find(s => s.nome.startsWith('SALMO ' + numero + ' ')) || salmos[0];
 }
 
 /* ══ PIXEL ══ */
@@ -1140,18 +1139,15 @@ document.addEventListener('DOMContentLoaded', function () {
     const heroSection  = document.getElementById('hero-section');
     const brandSubtle  = document.querySelector('.brand-subtle');
     const resultsWrap  = document.getElementById('results');
+    const respostas    = {};
 
-    /* CTA hero → inicia quiz */
     document.getElementById('hero-start-btn').addEventListener('click', function () {
         heroSection.style.display  = 'none';
         brandSubtle.style.display  = 'none';
         progressWrap.style.display = 'block';
         quizArea.style.display     = 'block';
         progressBar.style.width    = '14%';
-
-        setTimeout(() => {
-            progressWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 100);
+        setTimeout(() => progressWrap.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
 
         if (typeof fbq !== 'undefined' && !pixelFired.quizStart) {
             fbq('track', 'Lead', { content_name: 'Quiz Iniciado' });
@@ -1159,12 +1155,15 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    /* Opções do quiz */
     document.querySelectorAll('.opt').forEach(function (opt) {
         opt.addEventListener('click', function () {
+            const bloco = this.closest('.q-block');
+            if (bloco.dataset.answered) return;
+            bloco.dataset.answered = '1';
             this.parentElement.querySelectorAll('.opt').forEach(s => s.classList.remove('selected'));
             this.classList.add('selected');
-            const qId = parseInt(this.closest('.q-block').id.replace('question-', ''));
+            const qId = parseInt(bloco.id.replace('question-', ''), 10);
+            respostas['q' + qId] = this.querySelector('input').value;
             setTimeout(() => goNext(qId), 450);
         });
     });
@@ -1178,21 +1177,19 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function showResults() {
-        const salmo = salmos[Math.floor(Math.random() * salmos.length)];
+        const salmo = calcularSalmo(respostas);
         progressBar.style.width = '100%';
 
-        document.getElementById('psalm-name').textContent           = salmo.nome;
-        document.getElementById('divine-msg').innerHTML             = salmo.divineMsg.replace(/\n/g, '<br>');
-        document.getElementById('psalm-text').textContent           = salmo.texto;
-        document.getElementById('psalm-meditation').innerHTML       = salmo.meditacao;
-        document.getElementById('psalm-prayer').innerHTML           = salmo.oracao;
-
+        document.getElementById('psalm-name').textContent     = salmo.nome;
+        document.getElementById('divine-msg').innerHTML       = salmo.divineMsg.replace(/\n/g, '<br>');
+        document.getElementById('psalm-text').textContent     = salmo.texto;
+        document.getElementById('psalm-meditation').innerHTML = salmo.meditacao;
+        document.getElementById('psalm-prayer').innerHTML     = salmo.oracao;
         document.getElementById('psalm-action').innerHTML = salmo.acoes.map((a, i) => `
             <div class="action-step">
                 <div class="action-num">${i + 1}</div>
                 <div class="action-text">${a}</div>
             </div>`).join('');
-
         document.getElementById('transition-title').textContent =
             'Existe um motivo para você ter recebido ' + salmo.nome.split('—')[0].trim() + ' hoje.';
 
@@ -1200,10 +1197,7 @@ document.addEventListener('DOMContentLoaded', function () {
         quizArea.style.display     = 'none';
         progressWrap.style.display = 'none';
         resultsWrap.style.display  = 'block';
-
-        setTimeout(() => {
-            resultsWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 200);
+        setTimeout(() => resultsWrap.scrollIntoView({ behavior: 'smooth', block: 'start' }), 200);
 
         if (typeof fbq !== 'undefined') {
             fbq('track', 'CompleteRegistration', { value: 37.00, currency: 'BRL' });
@@ -1212,27 +1206,40 @@ document.addEventListener('DOMContentLoaded', function () {
                 pixelFired.viewContent = true;
             }
         }
-
-        setTimeout(startTimer, 800);
+        startTimer();
     }
 
+    /* Cronômetro por visitante + acessos que só diminuem */
     function startTimer() {
         const mEl     = document.getElementById('minutes');
         const sEl     = document.getElementById('seconds');
         const spotsEl = document.getElementById('spots-left');
         if (!mEl || !sEl) return;
 
-        let secs  = 15 * 60;
-        let spots = Math.floor(Math.random() * 5) + 5;
-        spotsEl.textContent = spots + ' acessos';
+        let spots = parseInt(store.get('vm_spots'), 10);
+        if (!spots || isNaN(spots)) spots = 7;
+        let lastDrop = parseInt(store.get('vm_spots_drop'), 10) || Date.now();
+        const renderSpots = () => {
+            spotsEl.textContent = spots + (spots === 1 ? ' acesso' : ' acessos');
+            store.set('vm_spots', spots);
+            store.set('vm_spots_drop', lastDrop);
+        };
+        renderSpots();
 
-        const interval = setInterval(() => {
+        let interval;
+        function tick() {
+            const restante = Math.max(0, OFFER_MS - (Date.now() - offerStart));
+            const secs = Math.ceil(restante / 1000);
             mEl.textContent = String(Math.floor(secs / 60)).padStart(2, '0');
             sEl.textContent = String(secs % 60).padStart(2, '0');
-            if (secs % 120 === 0 && spots > 2) { spots--; spotsEl.textContent = spots + ' acessos'; }
-            secs--;
-            if (secs < 0) { clearInterval(interval); mEl.textContent = '00'; sEl.textContent = '00'; }
-        }, 1000);
+
+            if (spots > 2 && Date.now() - lastDrop >= 120000) {
+                spots--; lastDrop = Date.now(); renderSpots();
+            }
+            if (restante === 0 && interval) clearInterval(interval);
+        }
+        tick();
+        if (Math.max(0, OFFER_MS - (Date.now() - offerStart)) > 0) interval = setInterval(tick, 1000);
     }
 });
 </script>
